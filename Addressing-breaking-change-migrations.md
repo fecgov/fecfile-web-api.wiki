@@ -7,8 +7,7 @@ API container, exec tab:
 ```python manage.py makemigrations```
 
 ### Deprecate field
-See https://github.com/3YOURMIND/django-deprecate-fields/?tab=readme-ov-file#usage
-1. Mark field as deprecated (see above)
+1. Mark field as deprecated (see [django-deprecate-fields docs](https://github.com/3YOURMIND/django-deprecate-fields/?tab=readme-ov-file#usage))
 2. Generate migration
 3. Enter follow-up issue for future sprint to remove the field. This migration will need to be ignored by the linter. Example: https://github.com/fecgov/fecfile-web-api/pull/1224/commits/f151ecf4cd1125460a6b3709e694d6d3603464a4
 
