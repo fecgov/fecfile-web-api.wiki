@@ -17,3 +17,6 @@ python manage.py makemigrations
 1. Confirm with Tech lead on this choice
 2. See https://github.com/3YOURMIND/django-migration-linter/blob/main/docs/usage.md#ignoring-migrations
 3. Example: https://github.com/fecgov/fecfile-web-api/pull/1224/commits/f151ecf4cd1125460a6b3709e694d6d3603464a4
+
+### Manually test reversing your migrations
+https://docs.djangoproject.com/en/5.1/topics/migrations/#reversing-migrations
