@@ -4,7 +4,9 @@ Reference https://github.com/3YOURMIND/django-migration-linter/blob/main/docs/in
 ### Running locally
 Inside docker:
 API container, exec tab:
-```python manage.py makemigrations```
+```
+python manage.py makemigrations
+```
 
 ### Deprecate field
 1. Mark field as deprecated (see [django-deprecate-fields docs](https://github.com/3YOURMIND/django-deprecate-fields/?tab=readme-ov-file#usage))
