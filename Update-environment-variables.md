@@ -1,0 +1,1 @@
+fec.gov has a good wiki: https://github.com/fecgov/openFEC/wiki/Switch-out-cf-environment-variables
