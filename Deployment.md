@@ -76,7 +76,7 @@ See [Repositories](#repositories) for full list
 - If all tests pass, continue
 - (If commits were made to release/sprint-#) Developer creates a PR in GitHub to merge release/sprint-# branch into the `develop` branch
 - Reviewer approves PR and merges into `develop`
-- Delete release/sprint-# branch
+- Delete old release/sprint-# branches if they exist
 - Publish a new release using tag sprint-#, be sure to Auto-generate release notes
   - On Github, click on "Code" tab, then the "tags" link, then the "Releases" toggle
   - Click the button "Draft a new release"
