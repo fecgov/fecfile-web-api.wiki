@@ -42,6 +42,7 @@ git push --set-upstream origin release/sprint-#
 ```
 
 - Developer creates a PR in GitHub to merge release/sprint-# branch into the `main` branch to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
+- Tag reviewers on pull request(s)
 
 ## Create and deploy a hotfix
 
