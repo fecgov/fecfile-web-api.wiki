@@ -73,7 +73,7 @@ git push --set-upstream origin hotfix/my-fix
 See [Repositories](#repositories) for full list 
 
 - Make sure reviewers have approved PRs in all repos (API/web app/proxy/validate)
-- Rebuild the `main` branche in CircleCI, make sure it passes
+- Rebuild the `main` branch in CircleCI, make sure it passes
 - Merge one PR at a time into `main` and check CircleCI for passing pipeline tests
 - If all tests pass, continue
 - (If commits were made to release/sprint-#) Developer creates a PR in GitHub to merge release/sprint-# branch into the `develop` branch
