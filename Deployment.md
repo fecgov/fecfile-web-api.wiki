@@ -41,7 +41,7 @@ git checkout -b release/sprint-# develop
 git push --set-upstream origin release/sprint-#
 ```
 
-- Developer creates a PR in GitHub to merge release/sprint-# branch into the `main` branch to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
+- Developer creates a PR in GitHub to merge release/sprint-# branch into the `main` and `test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
 - (optional) Tag reviewers on pull request(s)
 - Let the team know (and email QA team) that the release branch has been deployed to stage
 
@@ -68,16 +68,22 @@ git push --set-upstream origin hotfix/my-fix
 - [auto] `develop` is deployed to `dev`. Make sure the build passes before deploying to `main`.
 - Developer deploys hotfix/my-fix branch to main using **Deploying a release to test/production** instructions below
 
-## Deploying a release to test/production
+## Deploying a release to test and production
 
 See [Repositories](#repositories) for full list 
 
-- Make sure reviewers have approved PRs in all repos (API/web app/proxy/validate)
-- Rebuild the `main` branch in CircleCI, make sure it passes
-- Merge one PR at a time into `main` and check CircleCI for passing pipeline tests
+First deploy to Test
+- Make sure reviewers have approved `release/sprint-#` -> `test` PRs in all repos (API/web app/proxy/validate)
+- Merge one PR at a time into `test` and check CircleCI for passing pipeline tests
 - If all tests pass, continue
 - (If commits were made to release/sprint-#) Developer creates a PR in GitHub to merge release/sprint-# branch into the `develop` branch
 - Reviewer approves PR and merges into `develop`
+
+Then deploy to Prod
+- Make sure reviewers have approved `release/sprint-#` -> `main` PRs in all repos (API/web app/proxy/validate)
+- Rebuild the `main` branch in CircleCI, make sure it passes
+- Merge one PR at a time into `main` and check CircleCI for passing pipeline tests
+- If all tests pass, continue
 - Delete old release/sprint-# branches if they exist
 - Publish a new release using tag sprint-#, be sure to Auto-generate release notes
   - On Github, click on "Code" tab, then the "tags" link, then the "Releases" toggle
