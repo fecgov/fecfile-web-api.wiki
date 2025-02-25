@@ -1,2 +1,3 @@
 - Initiate incident response process
+- Contact one of the tech leads to re-enable ssh in the production environment: https://cli.cloudfoundry.org/en-US/v6/allow-space-ssh.html
 - Follow cloud.gov's backup recovery process: https://cloud.gov/docs/services/relational-database/#backup-and-recovery
