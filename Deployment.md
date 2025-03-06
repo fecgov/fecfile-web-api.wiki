@@ -46,7 +46,7 @@ git push --set-upstream origin release/sprint-#
 - (optional) Tag reviewers on pull request(s)
 - Make sure deploys to stage and end-to-end-tests pass (may need to re-run E2E)
 - Test logging in to stage environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
-- Let the team know (and email QA team) that the release branch has been deployed to stage
+- Let the team know (and email QA team) that the release branch has been deployed to stage, ask developers to review their work there
 
 ## Create and deploy a hotfix
 
