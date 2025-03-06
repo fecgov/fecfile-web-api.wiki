@@ -43,6 +43,8 @@ git push --set-upstream origin release/sprint-#
 
 - Developer creates two PR's per repository in GitHub to merge release/sprint-# branch into the `main` and `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
 - (optional) Tag reviewers on pull request(s)
+- Make sure deploys to stage and end-to-end-tests pass
+- Test logging in to stage environment (stage.fecfile.fec.gov)
 - Let the team know (and email QA team) that the release branch has been deployed to stage
 
 ## Create and deploy a hotfix
