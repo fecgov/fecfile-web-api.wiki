@@ -5,7 +5,7 @@
 - Web APP: https://github.com/fecgov/fecfile-web-app
 - Validator: https://github.com/fecgov/fecfile-validate
 
-_Special Note:_ If the fecfile-validate repo was updated, the commit of the update needs to be updated in the requirements.txt file otherwise the CircleCI cache will not roll out the change.
+_Special Note:_ If the fecfile-validate repo was updated, the commit of the update needs to be updated in the requirements.txt file in the fecfile-web-api repo otherwise the CircleCI cache will not roll out the change.
 
 
 ## Create a feature branch
