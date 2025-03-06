@@ -41,7 +41,7 @@ git checkout -b release/sprint-# develop
 git push --set-upstream origin release/sprint-#
 ```
 
-- Developer creates a PR in GitHub to merge release/sprint-# branch into the `main` and `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
+- Developer creates two PR's per repository in GitHub to merge release/sprint-# branch into the `main` and `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
 - (optional) Tag reviewers on pull request(s)
 - Let the team know (and email QA team) that the release branch has been deployed to stage
 
