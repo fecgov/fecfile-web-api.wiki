@@ -4,8 +4,7 @@ A Snyk online account has been set up for FEC to monitor the FECFile Online GitH
 2. Write up a ticket (1 for each vulnerable package, ok to combine per package if multiple found on the same day) to remediate the vulnerability.
 3. Point and mark each ticket with the following tags: "security", "high priority".
 4. Ticket title should contain the deadline date and severity (Critical/high: 30 days from discovery, Medium: 60 days from discovery, Low: 90 days from discovery)
-5. Move each new ticket into the sprint that will be deployed before the deadline.
-6. Review cloud.gov logs for any security events
-7. Update weekly assignment log with tickets created or "None".
+5. Review cloud.gov logs for any security events
+6. Update weekly assignment log with tickets created or "None".
 
 The weekly assignment log can be found in the Google drive 🔒 [here](https://docs.google.com/spreadsheets/d/1SNMOyGS4JAKgXQ0RhhzoX7M2ib1vm14dD0LxWNpssP4) 🔒
