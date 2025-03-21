@@ -25,6 +25,7 @@ Without the git-flow extensions:
 ## Create a release branch
 
 See [Repositories](#repositories) for full list 
+- Make sure all PRs for the given sprint are merged
 
 - Using git-flow extensions:
 
