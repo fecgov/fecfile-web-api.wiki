@@ -28,14 +28,12 @@ See [Repositories](#repositories) for full list
 - Make sure all PRs for the given sprint are merged
 
 - Using git-flow extensions:
-
 ```
 git flow release start sprint-#
 git push --set-upstream origin release/sprint-#
 ```
 
 - Without the git-flow extensions:
-
 ```
 git checkout develop
 git pull
@@ -43,9 +41,9 @@ git checkout -b release/sprint-# develop
 git push --set-upstream origin release/sprint-#
 ```
 
-- Developer creates two PR's per repository in GitHub to merge release/sprint-# branch into the `main` and `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
+- Developer creates two PRs per repository in GitHub to merge release/sprint-# branch into the `main` and `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
 - (optional) Tag reviewers on pull request(s)
-- Make sure deploys to stage and end-to-end-tests pass (may need to re-run E2E)
+- Pushing the release branch triggers deploying to STAGE. Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
 - Test logging in to stage environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
 - Let the team know (and email QA team) that the release branch has been deployed to stage, ask developers to review their work there
 
