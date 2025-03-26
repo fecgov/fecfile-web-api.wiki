@@ -86,7 +86,7 @@ Then deploy to Prod
 - Before merging PRs, rebuild the current `main` branch for each repo in CircleCI and make sure they all pass; these rebuilds can be done concurrently
 - Merge one PR at a time into `main` and check CircleCI for passing pipeline tests
 - If all tests pass, continue
-- Delete old release/sprint-# branches if they exist
+- Delete release/sprint-# branches prior to the current release/sprint-# branch, if they exist
 - Publish a new release using tag sprint-#, be sure to Auto-generate release notes
   - On Github, click on "Code" tab, then the "tags" link, then the "Releases" toggle
   - Click the button "Draft a new release"
