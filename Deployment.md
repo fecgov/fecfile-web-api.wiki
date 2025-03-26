@@ -83,7 +83,7 @@ First deploy to Test
 
 Then deploy to Prod
 - Make sure reviewers have approved `release/sprint-#` -> `main` PRs in all repos (API/web app/proxy/validate)
-- Rebuild the `main` branch in CircleCI, make sure it passes
+- Before merging PRs, rebuild the current `main` branch for each repo in CircleCI and make sure they all pass; these rebuilds can be done concurrently
 - Merge one PR at a time into `main` and check CircleCI for passing pipeline tests
 - If all tests pass, continue
 - Delete old release/sprint-# branches if they exist
