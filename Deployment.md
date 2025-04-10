@@ -73,10 +73,11 @@ git push --set-upstream origin hotfix/my-fix
 ## Deploying a release to test and production
 
 See [Repositories](#repositories) for full list 
+Redeploy `main` branch 
+- Rebuild the current `main` branch for each repo in CircleCI and make sure the deploys all succeed; these rebuilds can be done concurrently
 
 First deploy to Test
 - Make sure reviewers have approved `release/sprint-#` -> `release/test` PRs in all repos (API/web app/proxy/validate)
-- Rebuild the current `main` branch for each repo in CircleCI and make sure the deploys all succeed; these rebuilds can be done concurrently
 - Merge one PR at a time (API/web app/proxy/validate in order) into `release/test` and check CircleCI for passing pipeline tests before continuing
 - If all tests pass, continue
 - (If commits were made to release/sprint-#) Developer creates a PR in GitHub to merge release/sprint-# branch into the `develop` branch
