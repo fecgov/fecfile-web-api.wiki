@@ -41,7 +41,7 @@ git checkout -b release/sprint-# develop
 git push --set-upstream origin release/sprint-#
 ```
 
-- Developer creates two PRs per repository in GitHub to merge release/sprint-# branch into the `main` and `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
+- Developer creates **two** PRs per repository in GitHub to merge `release/sprint-#` branch into `main` and `release/sprint-#` into `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to test/production.
 - (optional) Tag reviewers on pull request(s)
 - Pushing the release branch triggers deploying to STAGE. Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
 - Test logging in to stage environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
