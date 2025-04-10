@@ -80,14 +80,14 @@ Redeploy `main` branch
 
 First deploy to Test
 - Make sure reviewers have approved `release/sprint-#` -> `release/test` PRs in all repos (API/web app/proxy/validate)
-- Merge one PR at a time (API/web app/proxy/validate in order) into `release/test` and check CircleCI for passing pipeline tests before continuing
+- Merge one PR at a time (in order: API/web app/proxy/validate) into `release/test` and check CircleCI for passing pipeline tests before continuing
 - If all tests pass, continue
 - (If commits were made to release/sprint-#) Developer creates a PR in GitHub to merge release/sprint-# branch into the `develop` branch
 - Reviewer approves PR and merges into `develop`
 
 Then deploy to Prod
 - Make sure reviewers have approved `release/sprint-#` -> `main` PRs in all repos (API/web app/proxy/validate)
-- Merge one PR at a time into `main` and check CircleCI for passing pipeline tests
+- Merge one PR at a time into `main` (in order: API/web app/proxy/validate) and check CircleCI for passing pipeline tests
 - If all tests pass, continue
 - Delete release/sprint-# branches prior to the current release/sprint-# branch, if they exist
 - Publish a new release using tag sprint-#, be sure to Auto-generate release notes
