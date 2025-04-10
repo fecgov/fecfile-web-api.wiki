@@ -80,16 +80,20 @@ First redeploy `main` branch
 
 Then deploy to Test
 - Make sure reviewers have approved `release/sprint-#` -> `release/test` PRs in all repos (API/web app/proxy/validate)
-- Merge one PR at a time (in order: API/web app/proxy/validate) into `release/test` and check CircleCI for passing tests and successful deploy before continuing
-- If all tests pass, continue
+- Merge the fecfile-web-api PR into `release/test` and check CircleCI for passing tests and successful deploy before continuing
+- Merge the fecfile-web-app PR into `release/test` and check CircleCI for passing tests and successful deploy before continuing
+- Merge the fecfile-api-proxy PR into `release/test` and check CircleCI for passing tests and successful deploy before continuing
+- Merge the fecfile-validate PR into `release/test` and check CircleCI for passing tests
 - (If commits were made to `release/sprint-#`) Developer creates a PR in GitHub to merge `release/sprint-#` branch into the `develop` branch
 - Reviewer approves PR and merges into `develop`
 
 Then deploy to Prod
 - Make sure reviewers have approved `release/sprint-#` -> `main` PRs in all repos (API/web app/proxy/validate)
-- Merge one PR at a time into `main` (in order: API/web app/proxy/validate) and check CircleCI for passing pipeline tests
-- If all tests pass, continue
-- Delete release/sprint-# branches prior to the current release/sprint-# branch, if they exist
+- Merge the fecfile-web-api PR into `main` and check CircleCI for passing tests and successful deploy before continuing
+- Merge the fecfile-web-app PR into `main` and check CircleCI for passing tests and successful deploy before continuing
+- Merge the fecfile-api-proxy PR into `main` and check CircleCI for passing tests and successful deploy before continuing
+- Merge the fecfile-validate PR into `main` and check CircleCI for passing tests before continuing
+- Delete `release/sprint-#` branches prior to the current `release/sprint-#` branch, if they exist
 - Publish a new release using tag sprint-#, be sure to Auto-generate release notes
   - On Github, click on "Code" tab, then the "tags" link, then the "Releases" toggle
   - Click the button "Draft a new release"
