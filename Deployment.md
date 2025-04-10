@@ -89,10 +89,10 @@ Then deploy to Test
 
 Then deploy to Prod
 - Make sure reviewers have approved `release/sprint-#` -> `main` PRs in all repos (API/web app/proxy/validate)
-- Merge the fecfile-web-api PR into `main` and check CircleCI for passing tests and successful deploy before continuing
-- Merge the fecfile-web-app PR into `main` and check CircleCI for passing tests and successful deploy before continuing
-- Merge the fecfile-api-proxy PR into `main` and check CircleCI for passing tests and successful deploy before continuing
-- Merge the fecfile-validate PR into `main` and check CircleCI for passing tests before continuing
+- Merge the `release/sprint-# -> main` [fecfile-web-api PR](https://github.com/fecgov/fecfile-web-api/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-api?branch=main) for passing tests and successful deploy before continuing
+- Merge the `release/sprint-# -> main` [fecfile-web-app PR](https://github.com/fecgov/fecfile-web-app/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-app?branch=main) for passing tests and successful deploy before continuing
+- Merge the  `release/sprint-# -> main` [fecfile-api-proxy PR](https://github.com/fecgov/fecfile-api-proxy/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-api-proxy?branch=main) for passing tests and successful deploy before continuing
+- Merge the `release/sprint-# -> main` [fecfile-validate PR](https://github.com/fecgov/fecfile-validate/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-validate?branch=main) for passing tests
 - Delete `release/sprint-#` branches prior to the current `release/sprint-#` branch, if they exist
 - Publish a new release using tag sprint-#, be sure to Auto-generate release notes
   - On Github, click on "Code" tab, then the "tags" link, then the "Releases" toggle
