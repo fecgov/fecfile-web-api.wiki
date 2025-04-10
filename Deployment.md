@@ -76,6 +76,7 @@ See [Repositories](#repositories) for full list
 
 First deploy to Test
 - Make sure reviewers have approved `release/sprint-#` -> `release/test` PRs in all repos (API/web app/proxy/validate)
+- Rebuild the current `main` branch for each repo in CircleCI and make sure the deploys all succeed; these rebuilds can be done concurrently
 - Merge one PR at a time (API/web app/proxy/validate in order) into `release/test` and check CircleCI for passing pipeline tests before continuing
 - If all tests pass, continue
 - (If commits were made to release/sprint-#) Developer creates a PR in GitHub to merge release/sprint-# branch into the `develop` branch
@@ -83,7 +84,6 @@ First deploy to Test
 
 Then deploy to Prod
 - Make sure reviewers have approved `release/sprint-#` -> `main` PRs in all repos (API/web app/proxy/validate)
-- Before merging PRs, rebuild the current `main` branch for each repo in CircleCI and make sure they all pass; these rebuilds can be done concurrently
 - Merge one PR at a time into `main` and check CircleCI for passing pipeline tests
 - If all tests pass, continue
 - Delete release/sprint-# branches prior to the current release/sprint-# branch, if they exist
