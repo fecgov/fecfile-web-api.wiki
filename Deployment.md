@@ -13,10 +13,10 @@ _Special Note:_ If the fecfile-validate repo was updated, the commit of the upda
 Using git-flow extensions:
 `git flow feature start feature_branch`
 
-Without the git-flow extensions:
-`git checkout develop
-    git pull
-    git checkout -b feature/feature_branch develop`
+Without the git-flow extensions:  
+`git checkout develop`  
+`git pull`  
+`git checkout -b feature/feature_branch develop`
 
 - Developer creates a GitHub PR when ready to merge to `develop` branch
 - Reviewer reviews and merges feature branch into `develop` via GitHub
