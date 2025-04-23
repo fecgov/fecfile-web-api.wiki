@@ -66,9 +66,9 @@ git push --set-upstream origin hotfix/my-fix
 ```
 
 - Developer creates a hotfix branch, commits changes, and **makes a PR to the `main` and `develop` branches**:
-- Reviewer merges hotfix/my-fix branch into `develop` and `main`
+- Reviewer merges hotfix/my-fix branch into `develop`
 - [auto] `develop` is deployed to `dev`. Make sure the build passes before deploying to `main`.
-- Developer deploys hotfix/my-fix branch to main using **Deploying a release to test/production** instructions below
+- If deploy to develop is successful, reviewer merges hotfix/my-fix branch into `main`.
 
 ## Deploying a release to test and production
 
