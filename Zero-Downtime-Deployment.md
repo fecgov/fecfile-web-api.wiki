@@ -219,9 +219,9 @@ In summary, database migrations present challenges to zero downtime deployment d
 
 ## Improved database operations
 
-### Parallel databases
+### Hot/warm database backups
 
-We could dramatically decrease the near-term complexity of performing and reversing database migrations if we maintained two databases.  In this scenario, during the normal operation the proxy reads from the primary database while writing to both databases.  The deployment process can then be:
+We could dramatically decrease the near-term complexity of performing and reversing database migrations if we maintained two databases in parallel.  In this scenario, during the normal operation the proxy reads from the primary database while writing to both databases.  The deployment process can then be:
 
 1. Call the current primary database "blue" and the secondary "green".
 2. Migrate the green database.  
@@ -238,7 +238,7 @@ Potential downsides:
 
 Alternatively, we could spin up the secondary database only during deployments and then tear it down after.  This would be less expensive in terms of cost but could significantly lengthen migration time by requiring that the database be duplicated each time, which may not scale well after the application goes live (and the amount of data increases dramatically), and removes our ability to easily switch back to the prior database hot backup.
 
-### Restoring dropped columns and tables
+### Cold database backups
 
 Or, rather than utilize two databases, it may be less costly to maintain differential backups.
 
