@@ -17,8 +17,7 @@ Deploying changes to multiple components within a single stack has greater compl
 
 ## Business Need
 
-We have a goal of consistently achieving zero downtime deployments.  These are deploys that do not cause or require any downtime and that are invisible to users.  Apart from the obvious, this is desirable for the following reasons:
-
+We have a goal of consistently achieving zero downtime deployments.  These are deploys that do not cause or require any downtime and that are invisible to users.  Apart from the obvious technical good, this is desirable for business reasons:
 * **Enhanced UX**: Users expect consistent and uninterrupted service; outages can cause frustration and loss of trust.  
 * **Operational Efficiency**: If the deploy plan includes an outage it’s going to be scheduled for off-peak hours, like late at night.  Not only does this mean having to coordinate adjusted developer hours but late-night or out-of-band periods are the worst times to perform important system changes with respect to developer performance.  
 * **Agility**: The ability to deploy without causing downtime means you are less constrained in when you can deploy and therefore you can deploy more often and respond faster to customer needs.  
