@@ -223,13 +223,13 @@ In summary, database migrations present challenges to zero downtime deployment d
 
 We could dramatically decrease the near-term complexity of performing and reversing database migrations if we maintained two databases.  In this scenario, during the normal operation the proxy reads from the primary database while writing to both databases.  The deployment process can then be:
 
-1. Assume the current primary database is blue.  
+1. Call the current primary database "blue" and the secondary "green".
 2. Migrate the green database.  
 3. Deploy the updated proxy.  
 4. As soon as the deployment is complete, the green database becomes primary.  
 5. Continue writing to both databases.
 
-For the duration of the migration, the proxy is not reading from the database; for the duration of the deployment, the proxy is reading from a database that is not in flux.  This setup means that we can roll back changes by pushing the updated code and switching the primary back to (in the above example) the blue database.
+For the duration of the migration, the database being migrated is not being read by the proxy so there is no possible mismatch between app and database versions.  This setup means that we can roll back changes by pushing the updated code and switching the primary back to (in the above example) the blue database.
 
 Potential downsides:
 * Double the cost of the database layer  
