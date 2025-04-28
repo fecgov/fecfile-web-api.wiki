@@ -23,7 +23,7 @@ We have a goal of consistently achieving zero downtime deployments.  These are d
 * **Operational Efficiency**: If the deploy plan includes an outage it’s going to be scheduled for off-peak hours, like late at night.  Not only does this mean having to coordinate adjusted developer hours but late-night or out-of-band periods are the worst times to perform important system changes with respect to developer performance.  
 * **Agility**: The ability to deploy without causing downtime means you are less constrained in when you can deploy and therefore you can deploy more often and respond faster to customer needs.  
 * **Compliance**: There may be statutory or SLA requirements limiting permissible downtime.  
-* **Team Morale**: Less risk of disruption results in greater developer confidence and less fear, resulting in attempting greater leaps.
+* **Team Morale**: Less risk of disruption results in greater developer confidence and less timidity, resulting in attempting greater leaps.
 
 ## ZDD in Abstract
 
