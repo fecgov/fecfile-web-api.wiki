@@ -10,7 +10,7 @@ Deploys are rarely so simple, though, particularly when they involve database mi
 
 Deploying changes to multiple components within a single stack has greater complexity than deploying a change to a single component, and performing a deploy that spans multiple components across the full stacks is even more complex.  With that complexity comes potential pitfalls and brittleness if not managed correctly.
 
-# Zero Downtime Deployment
+# Introduction
 
 ## Business Need
 
