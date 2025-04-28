@@ -10,7 +10,7 @@ When we think about performing a deploy, the simplest case is when only a single
 
 Deploys are rarely so simple, though, particularly when they involve database migrations.  When we want to add a new feature, it will often involve database schema changes, maybe a new API, and corresponding frontend UI components.  When we change how a backend API works, chances are we are going to have to adjust the frontend UI that utilizes that API.  An improvement to UI/UX may well require an adjustment to the APIs utilized.
 
-Deploying changes to multiple components within a single stack has greater complexity than deploying a change to a single component, and performing a deploy that spans multiple components across the full stacks is even more complex.  With that complexity comes potential pitfalls and brittleness if not managed correctly.
+Deploying changes to multiple components within a single stack has greater complexity than deploying a change to a single component, and performing a deploy that spans multiple components across the full stack is even more complex.  With that complexity comes potential pitfalls and brittleness if not managed correctly.
 
 ## Business Need
 
