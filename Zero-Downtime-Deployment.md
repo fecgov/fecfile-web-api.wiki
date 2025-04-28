@@ -8,7 +8,10 @@ When we think about performing a deploy, the simplest case is when only a single
 * We deploy an update to adjust some text in the web app, with no related change needed to the proxy or to anything in the backend.  
 * We deploy an update to refactor API log message output that does not require or depend on changes to the database or to anything in the frontend.
 
-Deploys are rarely so simple, though, particularly when they involve database migrations.  When we want to add a new feature, it will often involve database schema changes, maybe a new API, and corresponding frontend UI components.  When we change how a backend API works, chances are we are going to have to adjust the frontend UI that utilizes that API.  An improvement to UI/UX may well require an adjustment to the APIs utilized.
+Deploys are rarely so simple, though, particularly when they involve database migrations.
+* When we want to add a new feature, it will often involve database schema changes, maybe a new API, and corresponding frontend UI components.
+* When we change how a backend API works, we may have to adjust the frontend UI that utilizes that API.
+* An improvement to UI/UX may require a related adjustment to the APIs utilized.
 
 Deploying changes to multiple components within a single stack has greater complexity than deploying a change to a single component, and performing a deploy that spans multiple components across the full stack is even more complex.  With that complexity comes potential pitfalls and brittleness if not managed correctly.
 
