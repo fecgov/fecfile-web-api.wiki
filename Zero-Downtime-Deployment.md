@@ -273,10 +273,10 @@ This package modifies the Django PostgreSQL backend to apply migrations with a f
 Another take on the same concept:  
 [https://github.com/yandex/zero-downtime-migrations](https://github.com/yandex/zero-downtime-migrations)
 
-### Django syzygy app
+### Django syzygy package
 
 [https://github.com/charettes/django-syzygy](https://github.com/charettes/django-syzygy)  
-The syzygy Django app overrides the default makemigrations and migrate management commands and allows the developer to separate migrations into prerequisite and postponed migrations to control which run before the code is deployed and which run after all instances are done deploying, along with automatically postponing migrations that contain destructive operations.
+The syzygy Django package overrides the default makemigrations and migrate management commands and allows the developer to separate migrations into prerequisite and postponed migrations to control which run before the code is deployed and which run after all instances are done deploying, along with automatically postponing migrations that contain destructive operations.
 
 Other:  
 [https://github.com/ryanhiebert/django-safemigrate](https://github.com/ryanhiebert/django-safemigrate)
