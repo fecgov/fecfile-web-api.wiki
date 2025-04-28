@@ -234,7 +234,7 @@ For the duration of the migration, the database being migrated is not being read
 Potential downsides:
 * Double the cost of the database layer  
 * Might lose writes during long migrations?  
-* Requires that migrations are structured such that the proxy, and updates to the proxy, are always able to write to both the current and new schema.
+* Requires that updates to the proxy maintain backwards-compatibility by supporting the ability to write to both the old and new database schemas, resulting in some additional development overhead.
 
 Alternatively, we could spin up the secondary database only during deployments and then tear it down after.  This would be less expensive in terms of cost but could significantly lengthen migration time by requiring that the database be duplicated each time, which may not scale well after the application goes live and the amount of data increases dramatically.
 
