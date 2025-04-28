@@ -29,7 +29,7 @@ We have a goal of consistently achieving zero downtime deployments.  These are d
 
 What does Zero Downtime Deployment look like?  To return to the simplest case, say that we’re deploying an update to one component, like some text in the web app or the formatting of a log message.  During the deploy, one user will see the previous UI and a moment later, following the completion of the deploy, the next user to load the page will see the new one, or one API call will result in a log message in the prior format and the next, logged after the completion of the deploy, is in the new format.  There is no interruption of service.
 
-Once we have to coordinate deploying multiple components then we have to plan ahead to minimize disruption.  For example, to deploy a completely new feature we might first deploy the backend necessary to support it and only then, once it was deployed and tested, deploy the frontend update.  Deploying something new to the backend, before it can be used, is invisible to the users; the reverse would obviously make no sense – you wouldn’t present the users with new UI elements before the backend change was in place to support.
+Once we have to coordinate deploying multiple components then we have to plan ahead to minimize disruption.  For example, to deploy a completely new feature we might first deploy the backend necessary to support it and only then, once it was deployed and tested, deploy the frontend update.  Deploying something new to the backend, before it can be used, is invisible to the users; the reverse would obviously make no sense -- you wouldn’t present the users with a new UI element before the backend change was in place to support it.
 
 ## Database migrations: the complicating factor
 
