@@ -236,7 +236,7 @@ Potential downsides:
 * Might lose writes during long migrations?  
 * Requires that updates to the proxy maintain backwards-compatibility by supporting the ability to write to both the old and new database schemas, resulting in some additional development overhead.
 
-Alternatively, we could spin up the secondary database only during deployments and then tear it down after.  This would be less expensive in terms of cost but could significantly lengthen migration time by requiring that the database be duplicated each time, which may not scale well after the application goes live and the amount of data increases dramatically.
+Alternatively, we could spin up the secondary database only during deployments and then tear it down after.  This would be less expensive in terms of cost but could significantly lengthen migration time by requiring that the database be duplicated each time, which may not scale well after the application goes live (and the amount of data increases dramatically), and removes our ability to easily switch back to the prior database hot backup.
 
 ### Restoring dropped columns and tables
 
