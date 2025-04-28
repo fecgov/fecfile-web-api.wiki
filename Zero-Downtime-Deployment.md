@@ -4,7 +4,7 @@
 
 When we talk about “full-stack development”, we’re talking about the complete solution stack, frontend and backend, where each of those stacks may comprise multiple technologies or pieces of software.  In FECFile+’s case, for example, the frontend includes CloudFront. the proxy, and the web app and the backend includes the APIs and the database.
 
-When we think about performing a deploy, the simplest case is when only one component in a stack is changed.  For example:
+When we think about performing a deploy, the simplest case is when only a single component in one stack is changed.  For example:
 * We deploy an update to adjust some text in the web app, with no related change needed to the proxy or to anything in the backend.  
 * We deploy an update to refactor API log message output that does not require or depend on changes to the database or to anything in the frontend.
 
