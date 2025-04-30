@@ -78,6 +78,9 @@ See [Repositories](#repositories) for full list
 First redeploy `main` branch 
 
 - Rebuild the current `main` branch for each repo in CircleCI and make sure the deploys all succeed; these rebuilds can be done concurrently
+- [API main branch](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-api?branch=main)
+- [API proxy main branch)[https://app.circleci.com/pipelines/github/fecgov/fecfile-api-proxy?branch=main]
+- [Web app main branch)[https://app.circleci.com/pipelines/github/fecgov/fecfile-web-app?branch=main]
 
 Then deploy to Test
 - Make sure reviewers have approved `release/sprint-#` -> `release/test` PRs in all repos (API/web app/proxy/validate)
