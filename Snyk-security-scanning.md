@@ -2,9 +2,10 @@ A Snyk online account has been set up for FEC to monitor the FECFile Online GitH
 
 1. Review the vulnerability reports for each of the FECFile Online GitHub repository.
 2. Write up a ticket (1 for each vulnerability, okay to combine multiple vulnerabilities per package if found on the same day) to remediate the vulnerability.  Findings of false positives or accepted risks should also be written up in a ticket with the justification for ignoring it and put to Code Review for team review.
-3. Add each ticket to the next upcoming sprint with the "security" label and mark it "high priority" in the priority field
-4. Ticket title should contain the deadline date and severity (Critical/high: 30 days from discovery, Medium: 60 days from discovery, Low: 90 days from discovery)
-5. Review cloud.gov logs for any security events.
-6. Update weekly assignment log with tickets created or "None".
+3. Link each ticket created back to the week's Snyk ticket.
+4. Add each ticket to the next upcoming sprint with the "security" label and mark it "high priority" in the priority field
+5. Ticket title should contain the deadline date and severity (Critical/high: 30 days from discovery, Medium: 60 days from discovery, Low: 90 days from discovery)
+6. Review cloud.gov logs for any security events.
+7. Update weekly assignment log with tickets created or "None".
 
 The weekly assignment log can be found in the Google drive 🔒 [here](https://docs.google.com/spreadsheets/d/1SNMOyGS4JAKgXQ0RhhzoX7M2ib1vm14dD0LxWNpssP4) 🔒
