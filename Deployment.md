@@ -29,6 +29,8 @@ See [Repositories](#repositories) for full list
 
 - Using git-flow extensions:
 ```
+git checkout develop
+git pull 
 git flow release start sprint-#
 git push --set-upstream origin release/sprint-#
 ```
