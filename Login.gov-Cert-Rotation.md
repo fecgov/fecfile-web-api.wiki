@@ -58,7 +58,7 @@ cf run-task fecfile-web-api --command "$COMMAND" --name "$TASK_NAME"
 3. Execute the above command with replaced variables.  This will generate a private key and corresponding x509 public certificate and will stage the certificate in our S3 bucket and the private key in the OIDC_RP_CLIENT_SECRET_STAGING credential service value.
 Test markdown?”
 4. Verify the command completed successfully by looking for the following entry in the api logs (you can also see in the credential service the new key in the OIDC_RP_CLIENT_SECRET_STAGING variable and the new certificate in the S3 AWS bucket as gen_x509_pk_<timestamp>.crt):
-`cf logs fecfile-web-api --recent | grep $TASK_NAME`
+`cf logs fecfile-web-api --recent | grep "$TASK_NAME"`
 
 **FINISHED gen_and_stage_login_dot_gov_cert command**
 
