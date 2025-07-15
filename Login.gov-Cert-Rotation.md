@@ -86,9 +86,9 @@ Note: The certificate file downloaded must be the corresponding public key to th
 
 5. Once the new certificate is uploaded and activated in the login.gov “app” you are working on, login to Cloud Foundry as follows:
  cf login -a api.fr.cloud.gov  --sso
-6. Update/save the following command env var to include the dev/test/stage/prod into the <space> variableS.
+6. Update/save the following command into an env var (make sure you've got $TOKEN and $SPACE set).
 ```
-COMMAND="python django-backend/manage.py install_login_dot_gov_cert \"$TOKEN\" fec-fecfile <space> fecfile-api-creds-<space>"
+COMMAND="python django-backend/manage.py install_login_dot_gov_cert \"$TOKEN\" fec-fecfile $SPACE fecfile-api-creds-$SPACE"
 ```
 7. Get an Oauth token and run the command
 `TOKEN="$(cf oauth-token)"`
