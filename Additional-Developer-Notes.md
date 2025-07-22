@@ -11,6 +11,8 @@ Set up git secrets to protect oneself from committing sensitive information such
 
 ### Code formatting
 
+#### API
+
 [Black](https://github.com/psf/black) is the Python code formatter used on the project.
 
 - Install using `pip install black`.
@@ -24,6 +26,26 @@ Set up git secrets to protect oneself from committing sensitive information such
 ```
 
 - To format a specific file or directory manually, use `black <file_or_directory>`
+
+#### Front End
+
+[Prettier js](https://prettier.io/) is the Typescript/HTML/SCSS formatter used on the project.
+
+In vscode install the `Prettier - Code formatter`.
+In your vscode settings, set the following:
+```
+"[html]": {
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+"[typescript]": {
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+"[scss]": {
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+```
+
+
 
 ### Commit local code changes to origin daily
 
