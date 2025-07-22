@@ -44,6 +44,7 @@ In your vscode settings, set the following:
   "editor.defaultFormatter": "esbenp.prettier-vscode"
 },
 ```
+Make sure that there are not prettier settings in your settings file that will override the ones in `prettierrc.js`
 
 
 
