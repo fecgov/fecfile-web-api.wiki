@@ -1,5 +1,8 @@
 This section covers a few topics we think might help developers after setup.
 
+### OS Notes
+If you are using Windows, you will need to [install and use WSL](https://learn.microsoft.com/en-us/windows/wsl/install) for development rather than trying to use PowerShell due to various limitations with the tool. 
+
 ### Git Secrets
 
 Set up git secrets to protect oneself from committing sensitive information such as passwords to the repository.
