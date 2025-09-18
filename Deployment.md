@@ -77,13 +77,6 @@ git push --set-upstream origin hotfix/my-fix
 
 See [Repositories](#repositories) for full list 
 
-First redeploy `main` branch 
-
-- Rebuild the current `main` branch for each repo in CircleCI and make sure the deploys all succeed; these rebuilds can be done concurrently
-- [API main branch](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-api?branch=main)
-- [API proxy main branch](https://app.circleci.com/pipelines/github/fecgov/fecfile-api-proxy?branch=main)
-- [Web app main branch](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-app?branch=main)
-
 Then deploy to Test
 - Make sure reviewers have approved `release/sprint-#` -> `release/test` PRs in all repos (API/web app/proxy/validate)
 - Merge the `release/sprint-# -> release/test` [fecfile-web-api PR](https://github.com/fecgov/fecfile-web-api/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-api?branch=release%2Ftest) for passing tests and successful deploy before continuing
