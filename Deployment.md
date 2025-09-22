@@ -105,6 +105,6 @@ Then deploy to Prod
 
 ## Deploying test branches to develop
 
-Instructions: (link)
+Instructions: https://github.com/fecgov/fecfile-web-api/wiki/Manual-deployment
 
 Be careful not to deploy changes ahead of their release - when targeting develop, branch off develop. When targeting release, branch off latest release branch.
