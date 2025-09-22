@@ -102,3 +102,9 @@ Then deploy to Prod
   - Set Release title to "sprint-XX"
   - Click the button "Generate release notes"
   - Click the "Publish release" button
+
+## Deploying test branches to develop
+
+Instructions: (link)
+
+Be careful not to deploy changes ahead of their release - when targeting develop, branch off develop. When targeting release, branch off latest release branch.
