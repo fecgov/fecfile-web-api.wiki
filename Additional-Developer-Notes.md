@@ -19,7 +19,7 @@ Set up git secrets to protect oneself from committing sensitive information such
 [Black](https://github.com/psf/black) is the Python code formatter used on the project.
 
 - Install using `pip install black`.
-- If using vscode, install the Microsoft Black extension and then add (or update) the following section of your settings.json to the following so that code is formatted on save:
+- If using vscode, install the Black extension from Microsoft and then add (or update) the following section of your settings.json to the following so that code is formatted on save:
 
 ```
 "[python]": {
