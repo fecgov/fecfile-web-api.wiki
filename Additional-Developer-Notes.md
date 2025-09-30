@@ -49,7 +49,7 @@ In your vscode settings, set the following:
 ```
 Make sure that there are not prettier settings in your settings file that will override the ones in `prettierrc.js`
 
-Visual Studio Code allows you to format a file automatically when you save it. To enable this, open Settings and search for "format on save". Check the box of "Editor: Format on Save".
+Vscode allows you to format a file automatically when you save it. To enable this, open Settings and search for "format on save". Check the box of "Editor: Format on Save".
 
 
 
