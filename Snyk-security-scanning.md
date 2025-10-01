@@ -11,6 +11,6 @@ A Snyk online account has been set up for FEC to monitor the FECFile Online GitH
 9. Review cloud.gov logs for any security events.
 10. Update weekly assignment log with tickets created or "None".
 11. Link newly made tickets to weekly snyk ticket
-12. Move ticket to PR column and contact lead to review.
+12. If tickets were created, Move ticket to PR column and contact lead to review.  Otherwise (no new alerts), move to QA with comment "No new alerts"
 
 The weekly assignment log can be found in the Google drive 🔒 [here](https://docs.google.com/spreadsheets/d/1SNMOyGS4JAKgXQ0RhhzoX7M2ib1vm14dD0LxWNpssP4) 🔒
