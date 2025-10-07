@@ -20,4 +20,4 @@ main -> prod
 - Create a backfill PR to develop and merge after approval.
 
 ## Sensitive Variables
-We do not handle sensitive variables with the manifest files.  They are instead changed directly on the creds service.  Instructions for updating the creds service can be found in the team Cloud Foundry docs 🔒 https://docs.google.com/document/d/19sakCK77M00qVMvyTIrM3ntXx2SRaB3bJzLIhLv1eFE/edit?tab=t.0#heading=h.rq1ujb13am4e 🔒 
+We do not handle sensitive variables with the manifest files.  They are instead changed directly on the creds service.  Instructions for updating the creds service can be found in [the team Cloud Foundry docs](https://docs.google.com/document/d/19sakCK77M00qVMvyTIrM3ntXx2SRaB3bJzLIhLv1eFE/edit?tab=t.0#heading=h.rq1ujb13am4e). 🔒
