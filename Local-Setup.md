@@ -1,8 +1,6 @@
 # Frontend
 
-## Set up
-
-### Prerequisites
+## Prerequisites
 
 Software necessary to run the application locally:
 - node
@@ -24,7 +22,7 @@ npx -p @angular/cli ng serve
 
 to start a local server for the application. The front-end can then be accessed through [your browser at port 4200](http://localhost:4200/).
 
-### Backend
+# Backend
 
 ## Prerequisites
 
@@ -32,7 +30,7 @@ Software necessary to run the application locally:
 - [Docker](https://docs.docker.com/get-docker/)
 - [Docker Compose](https://docs.docker.com/compose/install/)
 
-#### Environment variables
+### Environment variables
 
 You will need to define a DJANGO_SECRET_KEY.  Locally you can just add something like this your rc file:
 `export DJANGO_SECRET_KEY="thisismykey"`
