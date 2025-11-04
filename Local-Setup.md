@@ -1,8 +1,8 @@
-### Frontend
+# Frontend
 
 ## Set up
 
-# Prerequisites
+### Prerequisites
 
 Software necessary to run the application locally:
 - node
