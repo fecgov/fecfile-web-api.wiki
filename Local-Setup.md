@@ -1,28 +1,48 @@
-# Frontend
+# Prerequisites
 
-## Prerequisites
-
-Software necessary to run the application locally:
+Frontend Software necessary to run the application locally:
 - node
 - npx
 
-### Running the Front-End locally
+Backend Software necessary to run the application locally:
 
-From within the 'fecfile-web-app/front-end' directory, install packages with:
+- [Docker](https://docs.docker.com/get-docker/)
+- [Docker Compose](https://docs.docker.com/compose/install/)
+
+If you're not a developer, this is all you need! However, if you want to run this application for development purposes, you will also need:
+
+- An IDE (VScode is recommended)
+- [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) (If using Windows)
+- Git Secrets
+- [Prettier js](https://prettier.io/)
+- Black Formatter
+
+Let this serve as a comprehensive checklist. This guide will explain how to set up everything listed here, so don't worry about having to do it all at once right away.
+
+# Running the Front-End locally
+
+First, install npm. In the terminal navigate to where you have the'fecfile-web-app/front-end' located on your machine and install packages with:
 
 ```
 npm install
 ```
 
-and run the application with the command:
+To start a local server that hosts the front end of the application, execute:
 
 ```
 npx -p @angular/cli ng serve
 ```
 
-to start a local server for the application. The front-end can then be accessed through [your browser at port 4200](http://localhost:4200/).
+If you're a developer and encounter an issue where your frontend code isn't compiling after you save your changes, run this to start the frontend instead:
 
-# Backend
+```
+npx -p @angular/cli ng serve --poll 2000
+```
+
+The front-end can then be accessed through your browser at port [4200](http://localhost:4200/).
+
+However, before you can access the application, you will also need to start the backend:
+
 
 ## Prerequisites
 
