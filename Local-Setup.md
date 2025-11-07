@@ -16,16 +16,17 @@ If you're a Windows user, please install WSL:
 
 If you're not a developer, this is all you need! However, if you want to run this application for development purposes, you will also need:
 
-- An IDE (VScode is recommended)
-- Git Secrets
+- An IDE ([VS Code](https://code.visualstudio.com/) is recommended)
+- [Python](https://www.python.org/)
+- [Git Secrets](https://github.com/awslabs/git-secrets#installing-git-secrets)
 - [Prettier js](https://prettier.io/)
-- Black Formatter
+- [Black](https://github.com/psf/black)
 
 Let this serve as a comprehensive checklist. This guide will explain how to set up everything listed here, so don't worry about having to do it all at once right away.
 
-## Running the Front-End locally
+## Running the Frontend locally
 
-###NPM
+### NPM
 
 First, install npm. In the terminal, navigate to where you have the `fecfile-web-app/front-end` located on your machine and install packages with:
 
@@ -49,7 +50,7 @@ The frontend can then be accessed through your browser at port [4200](http://loc
 
 However, before you can access the application, you will also need to start the backend.
 
-## Running the Back End locally
+## Running the Backend locally
 
 ### Docker
 
@@ -102,7 +103,7 @@ You'll need to set up git secrets to protect yourself from committing sensitive 
 On this project, we use [Black](https://github.com/psf/black) as our Python code formatter.
 
 - Install using `pip install black`.
-- If using vscode, install the Black extension from Microsoft and then add (or update) the following section of your `settings.json` to the following so that code is formatted on save:
+- If using VS Code, install the Black extension from Microsoft and then add (or update) the following section of your `settings.json` to the following so that code is formatted on save:
 
 ```
 "[python]": {
@@ -115,8 +116,8 @@ On this project, we use [Black](https://github.com/psf/black) as our Python code
 
 [Prettier js](https://prettier.io/) is the Typescript/HTML/SCSS formatter used on the project.
 
-In vscode install the `Prettier - Code formatter`.
-In your vscode settings, set the following:
+In VS Code install the `Prettier - Code formatter`.
+In your VS Code settings, set the following:
 ```
 "[html]": {
   "editor.defaultFormatter": "esbenp.prettier-vscode"
@@ -130,7 +131,7 @@ In your vscode settings, set the following:
 ```
 Make sure that there are not prettier settings in your settings file that will override the ones in `prettierrc.js`
 
-Vscode allows you to format a file automatically when you save it. To enable this, open Settings and search for "format on save". Check the box of "Editor: Format on Save".
+VS Code allows you to format a file automatically when you save it. To enable this, open Settings and search for "format on save". Check the box of "Editor: Format on Save".
 
 ### Commit local code changes to origin daily
 
@@ -140,7 +141,6 @@ As a best practice policy, please commit any feature code changes made during th
 
 The project is using the Google Python Style Guide as the baseline to keep code style consistent across project repositories.
 See here for comment style rules: https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings
-
 
 ## Docker basic usage
 
