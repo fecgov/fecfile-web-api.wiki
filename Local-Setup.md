@@ -1,6 +1,6 @@
-# Prerequisites
+This page provides instructions about how to run the app on your local machine.
 
-This page provides instructions about how to run the app on your local machine. To begin, here's a list of the software required:
+## Prerequisites
 
 Frontend Software necessary to run the application locally:
 - node
@@ -25,7 +25,9 @@ Let this serve as a comprehensive checklist. This guide will explain how to set 
 
 ## Running the Front-End locally
 
-First, install npm. In the terminal navigate to where you have the'fecfile-web-app/front-end' located on your machine and install packages with:
+###NPM
+
+First, install npm. In the terminal, navigate to where you have the `fecfile-web-app/front-end` located on your machine and install packages with:
 
 ```
 npm install
@@ -43,18 +45,22 @@ If you're a developer and encounter an issue where your frontend code isn't comp
 npx -p @angular/cli ng serve --poll 2000
 ```
 
-The front-end can then be accessed through your browser at port [4200](http://localhost:4200/).
+The frontend can then be accessed through your browser at port [4200](http://localhost:4200/).
 
 However, before you can access the application, you will also need to start the backend.
 
 ## Running the Back End locally
 
+### Docker
+
 First, install [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/)
 
-Before running the backend, You will need to define a DJANGO_SECRET_KEY. Locally you can just add something like this your .bashrc file:
-`export DJANGO_SECRET_KEY="thisismykey"`If you're a Windows user, open WSL to read and edit this file. 
+### Django Secret Key
 
-To generate a secret key, navigate to the django-backend folder in fecfile-web-api. You can run this command to generate one from the Python interpreter directly:
+Before running the backend, You will need to define a DJANGO_SECRET_KEY. Locally you can just add something like this your `.bashrc` file:
+`export DJANGO_SECRET_KEY="thisismykey"` If you're a Windows user, open WSL to read and edit this file. 
+
+To generate a secret key, navigate to the `django-backend folder` in `fecfile-web-api`. You can run this command to generate one from the Python interpreter directly:
 
 ```
 python -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'
@@ -62,10 +68,12 @@ python -c 'from django.core.management.utils import get_random_secret_key; print
 
 Alternatively, you can use a package like [djecrety](https://djecrety.ir/).
 
+### EFO
+
 Next, you'll need to integrate with EFO.
 
 By default EFO services (print/upload) will be mocked.
-To integrate with EFO, open docker-compose.yml in fecfile-web-api to set the following environment variables:
+To integrate with EFO, open `docker-compose.yml` in `fecfile-web-api` to set the following environment variables:
 
 ```
 # Test EFO Services (for test filings):
@@ -83,9 +91,9 @@ for a better key, reach out to a team member or get one at https://api.open.fec.
 You'll need to set up git secrets to protect yourself from committing sensitive information such as passwords to the repository.
 
 - First install AWS git-secrets utility in your PATH so it can be run at the command line: https://github.com/awslabs/git-secrets#installing-git-secrets
-- Once you have git-secrets installed, run the `fecfile-web-api/install-git-secrets-hook.sh` shell script in the root directory of your cloned fecfile-web-api repo to install the pre-commit hooks.
+- Once you have git-secrets installed, run the `fecfile-web-api/install-git-secrets-hook.sh` shell script in the root directory of your cloned `fecfile-web-api` repo to install the pre-commit hooks.
   NOTE: The pre-commit hook is installed GLOBALLY by default so commits to all cloned repositories on your computer will be scanned for sensitive data. See the comments at the top of the script for local install options.
-- See git-secrets README for more features: https://github.com/awslabs/git-secrets#readme
+- See the git-secrets [README](https://github.com/awslabs/git-secrets#readme) for more features.
 
 ### Code formatting
 
@@ -94,7 +102,7 @@ You'll need to set up git secrets to protect yourself from committing sensitive 
 On this project, we use [Black](https://github.com/psf/black) as our Python code formatter.
 
 - Install using `pip install black`.
-- If using vscode, install the Black extension from Microsoft and then add (or update) the following section of your settings.json to the following so that code is formatted on save:
+- If using vscode, install the Black extension from Microsoft and then add (or update) the following section of your `settings.json` to the following so that code is formatted on save:
 
 ```
 "[python]": {
@@ -132,13 +140,6 @@ As a best practice policy, please commit any feature code changes made during th
 
 The project is using the Google Python Style Guide as the baseline to keep code style consistent across project repositories.
 See here for comment style rules: https://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings
-
-
-
-
-
-
-
 
 
 ## Docker basic usage
