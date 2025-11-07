@@ -9,17 +9,19 @@ Backend Software necessary to run the application locally:
 - [Docker](https://docs.docker.com/get-docker/)
 - [Docker Compose](https://docs.docker.com/compose/install/)
 
+If you're a Windows user, please install WSL:
+- [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+
 If you're not a developer, this is all you need! However, if you want to run this application for development purposes, you will also need:
 
 - An IDE (VScode is recommended)
-- [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) (If using Windows)
 - Git Secrets
 - [Prettier js](https://prettier.io/)
 - Black Formatter
 
 Let this serve as a comprehensive checklist. This guide will explain how to set up everything listed here, so don't worry about having to do it all at once right away.
 
-# Running the Front-End locally
+## Running the Front-End locally
 
 First, install npm. In the terminal navigate to where you have the'fecfile-web-app/front-end' located on your machine and install packages with:
 
@@ -41,22 +43,27 @@ npx -p @angular/cli ng serve --poll 2000
 
 The front-end can then be accessed through your browser at port [4200](http://localhost:4200/).
 
-However, before you can access the application, you will also need to start the backend:
+However, before you can access the application, you will also need to start the backend.
 
+## Running the Back End locally
 
-## Prerequisites
+First, install [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/)
 
-Software necessary to run the application locally:
-- [Docker](https://docs.docker.com/get-docker/)
-- [Docker Compose](https://docs.docker.com/compose/install/)
+Before running the backend, You will need to define a DJANGO_SECRET_KEY. Locally you can just add something like this your .bashrc file:
+`export DJANGO_SECRET_KEY="thisismykey"`If you're a Windows user, open WSL to read and edit this file. 
 
-### Environment variables
+To generate a secret key, navigate to the django-backend folder in fecfile-web-api. You can run this command to generate one from the Python interpreter directly:
 
-You will need to define a DJANGO_SECRET_KEY.  Locally you can just add something like this your rc file:
-`export DJANGO_SECRET_KEY="thisismykey"`
+```
+python -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'
+```
+
+Alternatively, you can use a package like [djecrety](https://djecrety.ir/).
+
+Next, you'll need to integrate with EFO.
 
 By default EFO services (print/upload) will be mocked.
-To integrate with EFO, set the following environment variables:
+To integrate with EFO, open docker-compose.yml in fecfile-web-api to set the following environment variables:
 
 ```
 # Test EFO Services (for test filings):
