@@ -36,3 +36,5 @@ To view only the access logs:
 ```
 docker logs <container-id> [-f] 2>/dev/null
 ```
+
+The `-f` (follow) flag causes the command to continue to output log messages as they occur until the user issues a break.
