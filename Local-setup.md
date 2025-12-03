@@ -232,3 +232,14 @@ ports:
 6. run the run config in vscode via the debug menu `Python Debugger: Remote Attach`
 7. you will see the api wait when it is started until you run the run config to finish it's initialization.
    then you can add breakpoints where you will and hit the api and it will break on those and you can inspect things.
+
+
+## Debugging in the APP
+When running locally, you can debug the application by opening developer tools (F12):
+* Clicking the `Sources` tab and browsing to localhost:4200/src/...<.ts_source_file>.  You can click to add breakpoints, inspect variables, etc.  
+* You can also use the `Elements` tab to select html elements directly and toggle css using the `Styles` subtab.
+* The `Application` tab allows you to inspect cookies and local storage.
+* The `Network` tab allows you to view http requests and inspect requests and responses (codes, body, header, etc).
+* The `Console` tab allows you to view any logged output from the app.
+
+Debugging can be accomplished when running locally or in the develop environment.  In higher environments where the code is minified/bundled, you will not be able to debug individual source files.
