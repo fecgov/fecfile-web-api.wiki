@@ -170,3 +170,65 @@ docker exec <container name> <command>
 ```
 docker compose build [<container name>] [--no-cache]
 ```
+
+When running docker compose your current directory will need to be fecfile-web-api. The reason for this is that docker compose looks for docker-compose.yml to be in the same directory where it's run. You will also need at least 3GB of memory allocated for docker during the build.
+
+### Spin up the containers
+```
+docker compose up
+```
+
+## Debugging in the API
+
+VSCode supports Python remote attached debugging to allow setting breakpoints, stepping through the API code, examining variables, etc.  To set this up, perform the following steps:
+1. Modify the `entrypoint.sh` file with the following:
+* add `pip install debugpy -t /tmp` near the top of the file (somewhere after the shebang)
+* update the `exec gunicorn ...` to prepend `python /tmp/debugpy --wait-for-client --listen 0.0.0.0:5678 -m` to `gunicorn` keyword
+* add `--timeout 90` to the end of the line
+* after this, the line should look similar to the following: `exec python /tmp/debugpy --wait-for-client --listen 0.0.0.0:5678 -m gunicorn --bind 0.0.0.0:8080 fecfiler.wsgi -w 1 --reload --timeout 90`
+
+2. Update `Dockerfile` to change `EXPOSE 8080` to be `EXPOSE 8080 5678`
+3. Update `docker-compose.yml` `api` section to contain the following ports definition:
+```
+ports:
+  - "5678:5678"
+```
+4. Replace the `fecfile-web-api/.vscode/launch.json` with the following:
+```
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python Debugger: Remote Attach",
+            "type": "debugpy",
+            "request": "attach",
+            "connect": {
+                "host": "localhost",
+                "port": 5678
+            },
+            "pathMappings": [
+                {
+                    "localRoot": "${workspaceFolder}/django-backend/fecfiler",
+                    "remoteRoot": "/opt/nxg_fec/fecfiler"
+                }
+            ],
+            "django": true,
+            "justMyCode": true
+        }
+    ]
+}
+```
+5. run on the api "sudo docker compose up --build"
+6. run the run config in vscode via the debug menu `Python Debugger: Remote Attach`
+7. you will see the api wait when it is started until you run the run config to finish it's initialization.
+   then you can add breakpoints where you will and hit the api and it will break on those and you can inspect things.
