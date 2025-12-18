@@ -61,6 +61,25 @@ git push --set-upstream origin release/sprint-#
 - Test logging in to STAGE environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
 - Let the team know (and email QA team) that the release branch has been deployed to STAGE, ask developers to review their work there
 
+# Create and deploy a patch to stage
+
+- Using git-flow extensions:
+
+```
+git checkout -b patch/my-fix release/sprint-#
+# Work happens here
+git push --set-upstream origin patch/my-fix
+```
+
+- Developer creates a patch branch, commits changes, and **makes a PR to the `release/sprint-#` branch**:
+- Reviewer approves
+- Developer or Reviewer merges patch/my-fix branch into `release/sprint-#`
+- [auto] `release/sprint-#` is deployed to STAGE.
+- If deploy to STAGE is successful, Developer creates a backfill pr from `release/sprint-#` into `develop`
+- Reviewer approves
+- Developer or Reviewer merges backfill pr
+- [auto] `develop` is deployed to DEV
+
 # Create and deploy a hotfix
 
 - Using git-flow extensions:
