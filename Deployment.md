@@ -63,8 +63,6 @@ git push --set-upstream origin release/sprint-#
 
 # Create and deploy a patch to stage
 
-- Using git-flow extensions:
-
 ```
 git checkout -b patch/my-fix release/sprint-#
 # Work happens here
