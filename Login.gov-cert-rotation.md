@@ -103,7 +103,8 @@ COMMAND="python django-backend/manage.py install_login_dot_gov_cert \"$TOKEN\" f
 10. Verify the credential service OIDC_RP_CLIENT_SECRET variable contains your new private key and the OIDC_RP_CLIENT_SECRET_BACKUP variable contains the old one.
 11. Restart the API to allow the new key to take effect.
 12. At some time in the future, the old certificate can be removed from the login.gov dashboard app using the “Remove this  certificate” option in the edit screen.
-13. NOTE: If the new key/cert doesn’t work for some reason, you can revert to the old OIDC private key before the old certificate is deleted.  This can be done in the Backout the certificate section.
+13. TEST LOGGING IN
+14. NOTE: If the new key/cert doesn’t work for some reason, you can revert to the old OIDC private key before the old certificate is deleted.  This can be done in the Backout the certificate section.
 
 ## Backout the certificate:
 If the new certificate doesn’t work for some reason, you can backout the new certificate using the following instructions.  **NOTE: this will only work if the installation command was successful and you have not deleted the old certificate in the login.gov dashboard.**
