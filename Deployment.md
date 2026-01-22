@@ -108,20 +108,24 @@ See [Repositories](#repositories) for full list.
 
 First deploy to TEST:
 - Make sure reviewers have approved `release/sprint-#` -> `release/test` PRs in all repos (API/web app/proxy/validate)
+- Rebuild latest deploy to test via `release/test` branch in CircleCI
 - Merge the `release/sprint-# -> release/test` [fecfile-web-api PR](https://github.com/fecgov/fecfile-web-api/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-api?branch=release%2Ftest) for passing tests and successful deploy before continuing
 - Merge the `release/sprint-# -> release/test` [fecfile-web-app PR](https://github.com/fecgov/fecfile-web-app/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-app?branch=release%2Ftest) for passing tests and successful deploy before continuing
 - Merge the  `release/sprint-# -> release/test` [fecfile-api-proxy PR](https://github.com/fecgov/fecfile-api-proxy/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-api-proxy?branch=release%2Ftest) for passing tests and successful deploy before continuing
 - Merge the `release/sprint-# -> release/test` [fecfile-validate PR](https://github.com/fecgov/fecfile-validate/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-validate?branch=release%2Ftest) for passing tests
+- Test logging in to TEST environment ([test.fecfile.fec.gov](https://test.fecfile.fec.gov/))
 - If commits were made to `release/sprint-#`:
     - Developer creates a PR in GitHub to merge `release/sprint-#` branch into the `develop` branch
     - Reviewer approves PR and merges into `develop`
 
 Then deploy to PROD:
 - Make sure reviewers have approved `release/sprint-#` -> `main` PRs in all repos (API/web app/proxy/validate)
+- Rebuild latest deploy to prod via `main` branch in CircleCI
 - Merge the `release/sprint-# -> main` [fecfile-web-api PR](https://github.com/fecgov/fecfile-web-api/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-api?branch=main) for passing tests and successful deploy before continuing
 - Merge the `release/sprint-# -> main` [fecfile-web-app PR](https://github.com/fecgov/fecfile-web-app/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-app?branch=main) for passing tests and successful deploy before continuing
 - Merge the  `release/sprint-# -> main` [fecfile-api-proxy PR](https://github.com/fecgov/fecfile-api-proxy/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-api-proxy?branch=main) for passing tests and successful deploy before continuing
 - Merge the `release/sprint-# -> main` [fecfile-validate PR](https://github.com/fecgov/fecfile-validate/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-validate?branch=main) for passing tests
+- Test logging in to PROD environment ([fecfile.fec.gov](https://fecfile.fec.gov/))
 
 Finally:
 - Delete `release/sprint-#` branches prior to the previous `release/sprint-#` branch, if they exist
