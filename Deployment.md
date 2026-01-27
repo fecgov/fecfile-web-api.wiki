@@ -59,6 +59,7 @@ git push --set-upstream origin release/sprint-#
 - (optional) Tag reviewers on pull request(s)
 - Pushing the release branch triggers deploying to STAGE. Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
 - Test logging in to STAGE environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
+- Update the CircleCI `nightly-latest-sprint` schedule trigger target branch to this new one `release/sprint-#` (quick guide coming soon)
 - Let the team know (and email QA team) that the release branch has been deployed to STAGE, ask developers to review their work there
 
 # Create and deploy a patch to stage
