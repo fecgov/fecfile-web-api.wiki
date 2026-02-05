@@ -64,10 +64,10 @@ git push --set-upstream origin release/sprint-#
     - <img width="900" alt="nightly_nav_and_setup_page" src="https://github.com/user-attachments/assets/48fa3382-a99d-47d9-a9e4-fbb8db5e5586" />
 
   - update the target branch to the new `release/sprint-#` (image shows previous target branch)
-    - <img width="724" alt="nightly_update_branch" src="https://github.com/user-attachments/assets/251e4719-2117-4f0a-abcd-58b7c6dd149a" />
+    - <img height="724" alt="nightly_update_branch" src="https://github.com/user-attachments/assets/251e4719-2117-4f0a-abcd-58b7c6dd149a" />
 
   - scroll down and click save
-    - <img width="724" alt="nightly_scroll_and_save" src="https://github.com/user-attachments/assets/5d7a302e-6b8d-49b2-a1a8-c039cdc7069c" />
+    - <img height="724" alt="nightly_scroll_and_save" src="https://github.com/user-attachments/assets/5d7a302e-6b8d-49b2-a1a8-c039cdc7069c" />
 
 
 - Let the team know (and email QA team) that the release branch has been deployed to STAGE, ask developers to review their work there
