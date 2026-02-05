@@ -61,10 +61,10 @@ git push --set-upstream origin release/sprint-#
 - Test logging in to STAGE environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
 - Update the CircleCI `nightly-latest-sprint` schedule trigger target branch to this new one `release/sprint-#` (quick guide coming soon)
   - navigate to [CircleCI Project Setup](https://app.circleci.com/settings/project/github/fecgov/fecfile-web-app/setup) page, expand accordion, and click the edit button
-    - <img width="1545" height="1092" alt="nightly_nav_and_setup_page" src="https://github.com/user-attachments/assets/48fa3382-a99d-47d9-a9e4-fbb8db5e5586" />
+    - <img width="719" height="920" alt="nightly_nav_and_setup_page" src="https://github.com/user-attachments/assets/48fa3382-a99d-47d9-a9e4-fbb8db5e5586" />
 
   - update the target branch to the new `release/sprint-#` (image shows previous target branch)
-    - <img width="1545" height="1092" alt="nightly_nav_and_setup_page" src="https://github.com/user-attachments/assets/db55ae89-837b-4d10-a61e-57979b0d8677" />
+    - <img width="719" height="920" alt="nightly_nav_and_setup_page" src="https://github.com/user-attachments/assets/db55ae89-837b-4d10-a61e-57979b0d8677" />
 
   - scroll down and click save
     - <img width="719" height="920" alt="nightly_scroll_and_save" src="https://github.com/user-attachments/assets/5d7a302e-6b8d-49b2-a1a8-c039cdc7069c" />
