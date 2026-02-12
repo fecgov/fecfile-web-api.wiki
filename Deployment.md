@@ -111,6 +111,7 @@ git push --set-upstream origin hotfix/my-fix
 - [auto] `develop` is deployed to DEV. Make sure the build passes before deploying to `main`.
 - Trigger rebuild of `main` without hotfix to ensure stable build.
 - If deploy to DEV is successful, reviewer merges hotfix/my-fix branch into `main`.
+- Make sure E2E tests pass in `main`
 
 # Deploying a release to TEST and PROD
 
