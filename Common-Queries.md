@@ -1,0 +1,99 @@
+When interacting with the python shell through `python manage.py shell`, these are some tools for quickly getting useful data from the database.
+
+## Helper functions used in some of the queries below
+```
+def get_averages(items):
+    items.sort()
+    length = len(items)
+    first_q = items[:length//4]
+    second_q = items[length//4:length//2]
+    third_q = items[length//2:length//4*3]
+    fourth_q = items[length//4*3:]
+    mean = sum(items)/length
+    return {"1st quartile": first_q[-1], "2nd quartile": second_q[-1], "3rd quartile": third_q[-1], "Max": fourth_q[-1], "Mean": mean}
+
+def print_keyvalues(dict):
+    for key in dict.keys():
+        print(f"{key}: {dict[key]}")
+```
+
+
+
+## Quick queries
+
+- Number of committees
+```
+CommitteeAccount.objects.count()
+```
+
+- Number of users
+```
+User.objects.count()
+```
+
+- Number of reports per committee
+```
+committee_report_counts = []
+for committee in CommitteeAccount.objects.all():
+    r_count = Report.objects.filter(committee_account=committee).count()
+    committee_report_counts.append(r_count)
+
+averages = get_averages(committee_report_counts)
+print_keyvalues(averages)
+```
+
+- Number of transactions per committee
+```
+committee_transaction_counts = []
+for committee in CommitteeAccount.objects.all():
+    t_count = Transaction.objects.filter(committee_account=committee).count()
+    committee_transaction_counts.append(t_count)
+
+averages = get_averages(committee_transaction_counts)
+print_keyvalues(averages)
+```
+
+- Number of transactions per report
+```
+report_transaction_counts = []
+for report in Report.objects.all():
+    t_count = Transaction.objects.filter(reports=report)
+    report_transaction_counts.append(t_count)
+
+averages = get_averages(committee_transaction_counts)
+print_keyvalues(averages)
+```
+
+- Breakdown of transaction types 
+```
+tti_counts = {}
+for transaction in Transaction.objects.all():
+    tti = transaction.transaction_type_identifier
+    tti_counts[tti] = tti_counts.get(tti, 0) + 1
+
+print(tti_counts)
+```
+
+- Breakdown of transaction tiers
+```
+filter_keys = [
+  {"parent_transaction__isnull":True},
+  {"parent_transaction__isnull":False, "parent_transaction__parent_transaction__isnull": True},
+  {"parent_transaction__parent_transaction__isnull":False}
+]
+for i in range(3):
+  print(f"Tier {'I'*(i+1)}: {Transaction.objects.filter(**filter_keys[i]).count()}")
+```
+
+- “Carryover” type transactions (C/C2/D)
+```
+for model in [ScheduleC, ScheduleC2, ScheduleD]: print(f"{model.__name__}: {model.objects.count()}")
+```
+
+## Adjustments
+
+- Examples of common models:  
+User, CommitteeAccount, MemoText, Transaction, Contact, ScheduleA, ScheduleB, Report, Form3X
+
+- Filtering for a specific committee ID  
+you can add `committee_account__committee_id="C????????"` to any existing `filter()` or you can replace any `all()` with a `filter()`
