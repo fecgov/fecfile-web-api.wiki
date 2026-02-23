@@ -1,6 +1,6 @@
 When interacting with the python shell through `python manage.py shell`, these are some tools for quickly getting useful data from the database.
 
-## Helper functions used in some of the queries below
+## Helper functions
 ```
 def get_averages(items):
     items.sort()
