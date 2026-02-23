@@ -1,4 +1,4 @@
-When interacting with the python shell through `python manage.py shell`, these are some tools for quickly getting useful data from the database.
+When interacting with the python shell through `python manage.py shell`, these are some tools for quickly getting useful data from the database.  Some of the queries require one or more of the helper functions defined on this page.  Entering them once at the start of a session is enough.  Additionally, these queries can be very easily modified, and some common modifications are listed at the bottom.
 
 ## Helper functions
 ```
