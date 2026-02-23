@@ -45,12 +45,18 @@ print_keyvalues(averages)
 - Number of transactions per committee
 ```
 committee_transaction_counts = []
+highest_count = 0
+biggest_committee = None
 for committee in CommitteeAccount.objects.all():
     t_count = Transaction.objects.filter(committee_account=committee).count()
     committee_transaction_counts.append(t_count)
+    if t_count > highest_count:
+        highest_count = t_count
+        biggest_committee = committee
 
 averages = get_averages(committee_transaction_counts)
 print_keyvalues(averages)
+print(f"The largest committee is {biggest_committee.committee_id} with {highest_count} transactions")
 ```
 
 - Number of transactions per report
