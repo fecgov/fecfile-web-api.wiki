@@ -70,6 +70,28 @@ averages = get_averages(committee_transaction_counts)
 print_keyvalues(averages)
 ```
 
+- Number of transactions per contact
+```
+contact_transaction_counts = []
+for c in Contact.objects.all():
+    ct_set_keys = []
+    for i in range(1, 6):
+        ct_set_keys.append(f"contact_{i}_transaction_set")
+    
+    for n in ["I", "II", "III", "IV", "V"]:
+        ct_set_keys.append(f"contact_candidate_{n}_transaction_set")
+    
+    ct_set_keys.append("contact_affiliated_transaction_set")
+    transaction_count = 0
+    for key in ct_set_keys:
+        transaction_count += getattr(c, key).count()
+    
+    contact_transaction_counts.append(transaction_count)
+    
+averages = get_averages(contact_transaction_counts)
+print_keyvalues(averages)
+```
+
 - Breakdown of transaction types 
 ```
 tti_counts = {}
