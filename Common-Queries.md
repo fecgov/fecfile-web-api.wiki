@@ -3,13 +3,19 @@ When interacting with the python shell through `python manage.py shell`, these a
 ## Helper functions
 ```
 def get_averages(items):
-    items.sort()
     length = len(items)
+    if length == 0:
+        raise ValueError("Cannot get averages for an empty list")
+    
+    mean = sum(items)/length
+    if len(items) < 4:
+        return {"Mean": mean}
+    
+    items.sort()
     first_q = items[:length//4]
     second_q = items[length//4:length//2]
     third_q = items[length//2:length//4*3]
     fourth_q = items[length//4*3:]
-    mean = sum(items)/length
     return {"1st quartile": first_q[-1], "2nd quartile": second_q[-1], "3rd quartile": third_q[-1], "Max": fourth_q[-1], "Mean": mean}
 
 def print_keyvalues(dict):
