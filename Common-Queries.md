@@ -72,7 +72,7 @@ for report in Report.objects.all():
     t_count = Transaction.objects.filter(reports=report)
     report_transaction_counts.append(t_count)
 
-averages = get_averages(committee_transaction_counts)
+averages = get_averages(report_transaction_counts)
 print_keyvalues(averages)
 ```
 
