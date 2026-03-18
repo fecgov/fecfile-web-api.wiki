@@ -131,3 +131,8 @@ User, CommitteeAccount, MemoText, Transaction, Contact, ScheduleA, ScheduleB, Re
 
 - Filtering for a specific committee ID  
 you can add `committee_account__committee_id="C????????"` to any existing `filter()` or you can replace any `all()` with a `filter()`
+
+## Management Command
+
+All of the above queries can be run as a management command with:
+`python django-backend/manage.py get_overview [--committee_id <id>]`
