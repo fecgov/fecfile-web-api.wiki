@@ -30,10 +30,18 @@
     * Set the state of all in-progress report submission tasks to FAILED.
     * Syntax: `python manage.py fail_open_submissions`
 
-## User commands
+## Committee Account commands
 * add_user_to_committee
     * Add a user to a committee account.
     * Syntax: `python manage.py add_user_to_committee --user_email <email> --committee_id <ID>`
+* enable_committee_account
+    * Enables a committee account.
+    * Syntax: `python manage.py enable_committee_account --committee_id <ID>`
+* disable_committee_account
+    * Disables a committee account.
+    * Syntax: `python manage.py disable_committee_account --committee_id <ID>`
+
+## User commands
 * reset_security_consent_date
     * Resets the security consent expiration date for the user corresponding to the given email.
     * Syntax: `python manage.py reset_security_consent_date --email <email>`
