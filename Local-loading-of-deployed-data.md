@@ -4,6 +4,8 @@ When debugging issues that arise in a non-local environment, we may need to pull
 Depending on the environment, we can dump the entire database via `pg_dump` (if ssh is enabled in that environment) or a management command can be used to dump a single committee.
 
 ## Management Command (single committee)
+This command with obfuscate the name, email, and telephone number of contacts.
+
 Syntax: `python manage.py dump_committee_data --committee_id=<committee ID> [--redis=false]`
 
 If `redis` is set to false and `S3_SESSION` exists then the command will write to S3, otherwise it will write locally.
