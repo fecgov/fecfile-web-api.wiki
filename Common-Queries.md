@@ -1,6 +1,11 @@
-When interacting with the python shell through `python manage.py shell`, these are some tools for quickly getting useful data from the database.  Some of the queries require one or more of the helper functions defined on this page.  Entering them once at the start of a session is enough.  Additionally, these queries can be very easily modified, and some common modifications are listed at the bottom.
+We often need a quick way to validate the data in the database, for example after loading test data or running a migration or testing various other operations.  This page details a number of specific queries that can be run individually from the [Python shell](#python-shell) or all at once via a [management command](#management-command).
+
+# Python shell
+You may query the database through Python shell using `python manage.py shell`.  These queries can be very easily modified, and some common modifications are listed at the bottom.
 
 ## Helper functions
+Some of the queries require one or more of the helper functions defined on this page.  Entering them once at the start of a session is enough.
+
 ```
 def get_averages(items):
     length = len(items)
@@ -132,7 +137,7 @@ User, CommitteeAccount, MemoText, Transaction, Contact, ScheduleA, ScheduleB, Re
 - Filtering for a specific committee ID  
 you can add `committee_account__committee_id="C????????"` to any existing `filter()` or you can replace any `all()` with a `filter()`
 
-## Management Command
+# Management Command
 
 All of the above queries can be run as a management command with:
 `python django-backend/manage.py get_overview [--committee_id <id>]`
