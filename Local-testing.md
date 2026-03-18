@@ -1,4 +1,11 @@
 # Unit tests
+
+## From local CLI
+```
+docker exec -it fecfile-api python3 manage.py test [-k <test name>]
+```
+
+## From container shell
 Drop into the API container with:
 ```
 docker exec -it fecfile-api bash -H
