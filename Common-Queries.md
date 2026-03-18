@@ -32,17 +32,17 @@ def print_keyvalues(dict):
 
 ## Quick queries
 
-#### Number of committees
+**Number of committees**
 ```
 CommitteeAccount.objects.count()
 ```
 
-#### Number of users
+**Number of users**
 ```
 User.objects.count()
 ```
 
-#### Number of reports per committee
+**Number of reports per committee**
 ```
 committee_report_counts = []
 for committee in CommitteeAccount.objects.all():
@@ -53,7 +53,7 @@ averages = get_averages(committee_report_counts)
 print_keyvalues(averages)
 ```
 
-#### Number of transactions per committee
+**Number of transactions per committee**
 ```
 committee_transaction_counts = []
 highest_count = 0
@@ -70,7 +70,7 @@ print_keyvalues(averages)
 print(f"The largest committee is {biggest_committee.committee_id} with {highest_count} transactions")
 ```
 
-#### Number of transactions per report
+**Number of transactions per report**
 ```
 report_transaction_counts = []
 for report in Report.objects.all():
@@ -81,7 +81,7 @@ averages = get_averages(report_transaction_counts)
 print_keyvalues(averages)
 ```
 
-#### Number of transactions per contact
+**Number of transactions per contact**
 ```
 contact_transaction_counts = []
 for c in Contact.objects.all():
@@ -103,7 +103,7 @@ averages = get_averages(contact_transaction_counts)
 print_keyvalues(averages)
 ```
 
-#### Breakdown of transaction types 
+**Breakdown of transaction types**
 ```
 tti_counts = {}
 for transaction in Transaction.objects.all():
@@ -113,7 +113,7 @@ for transaction in Transaction.objects.all():
 print(tti_counts)
 ```
 
-#### Breakdown of transaction tiers
+**Breakdown of transaction tiers**
 ```
 filter_keys = [
   {"parent_transaction__isnull":True},
@@ -124,7 +124,7 @@ for i in range(3):
   print(f"Tier {'I'*(i+1)}: {Transaction.objects.filter(**filter_keys[i]).count()}")
 ```
 
-#### "Carryover" type transactions (C/C2/D)
+**"Carryover" type transactions (C/C2/D)**
 ```
 for model in [ScheduleC, ScheduleC2, ScheduleD]: print(f"{model.__name__}: {model.objects.count()}")
 ```
