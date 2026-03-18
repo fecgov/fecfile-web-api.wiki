@@ -8,7 +8,13 @@ You can then run unit tests with:
 ```
 python3 manage.py test [-k <test name>]
 ```
-# [Locust testing](https://github.com/fecgov/fecfile-web-api/wiki/Locust-testing)
+
+<br />
+
+# Locust testing
+See [Locust testing](https://github.com/fecgov/fecfile-web-api/wiki/Locust-testing) wiki page.
+
+<br />
 
 # Monitoring containers
 ```
