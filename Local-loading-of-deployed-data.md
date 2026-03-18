@@ -8,7 +8,7 @@ NOTE: This command will obfuscate the name, email, and telephone number of conta
 
 Syntax: `python manage.py dump_committee_data --committee_id=<committee ID> [--redis=false]`
 
-If `redis` is set to false and `S3_SESSION` exists then the command will write to S3, otherwise it will write locally.
+If `redis` is set to false and `S3_SESSION` exists then the command will write to S3, otherwise setting `redis` to false will write the output to local.
 
 ## `pg_dump` (entire database)
 
