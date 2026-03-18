@@ -6,7 +6,7 @@ Depending on the environment, we can dump the entire database via `pg_dump` (if 
 ## Management Command (single committee)
 NOTE: This command will obfuscate the name, email, and telephone number of contacts.
 
-Syntax: `python manage.py dump_committee_data --committee_id=<committee ID> [--redis=false]`
+Syntax: `python manage.py dump_committee_data --committee_id <committee ID> [--redis false]`
 
 If `redis` is set to false and `S3_SESSION` exists then the command will write to S3, otherwise setting `redis` to false will write the output to local.
 
