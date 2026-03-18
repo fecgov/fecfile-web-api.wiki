@@ -24,6 +24,13 @@ You will be prompted for a password.
     * Move your dump file into `fecfile-web-api/db/`
 
 # Loading data locally
+
+## Management Command (single committee)
+Loads committee data from a JSON file and adds a given user as a member.
+
+Syntax: `python manage.py load_committee_data --filename=<JSON file> --user_identifier=<email or UID>`
+
+## Manually (entire database)
 * Add `COPY <space>_dump_<date>.sql /docker-entrypoint-initdb.d/1.sql` to `db/Dockerfile`
 * Run `docker compose down` then `docker compose build --no-cache`.  Both are important.  Running just one or the other will prevent the db from loading how you want it to.
 * Make the test user the committee administrator of the committee you want to troubleshoot by adding the following to `django-backend/fixtures/e2e-test-data.json`:
