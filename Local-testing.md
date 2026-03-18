@@ -1,4 +1,4 @@
-## Running unit tests locally
+# Unit tests
 Drop into the API container with:
 ```
 docker exec -it fecfile-api bash -H
@@ -8,13 +8,14 @@ You can then run unit tests with:
 ```
 python3 manage.py test [-k <test name>]
 ```
+# [Locust testing](https://github.com/fecgov/fecfile-web-api/wiki/Locust-testing)
 
-## Monitoring containers
+# Monitoring containers
 ```
 docker stats
 ```
 
-#### Viewing logs
+## Viewing logs
 View logs for a single container:
 ```
 docker logs <container ID> [-f]
