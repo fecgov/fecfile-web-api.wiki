@@ -15,14 +15,14 @@
 * [load_committee_data](https://github.com/fecgov/fecfile-web-api/wiki/Local-loading-of-deployed-data#management-command-single-committee-1)
 * load_mocked_committee_data
     * Loads `mock_committee_data.json` from S3 bucket or `committee_accounts/management/commands/committee_data.json` from local container.
-    * Syntax: `python manage.py load_mocked_committee_data [--s3 <false>]`
+    * Syntax: `python manage.py load_mocked_committee_data [--s3]`
 * [delete_committee_account](https://github.com/fecgov/fecfile-web-api/blob/develop/performance-testing/README.md#quick-start)
 * [get_overview](https://github.com/fecgov/fecfile-web-api/wiki/Common-Queries#management-command)
 
 ## Report commands
 * delete_committee_reports
     * Delete all reports (and transactions) for a given committee. Optionally also delete contacts associated with the committee.
-    * Syntax: `python manage.py delete_committee_reports committee_id <id> [--delete-contacts <true>]`
+    * Syntax: `python manage.py delete_committee_reports committee_id <id> [--delete-contacts]`
 * reset_submitting_report
     * Reset all aspects of an in-progress report submission.
     * Syntax: `python manage.py reset_submitting_report report_id <id>`
