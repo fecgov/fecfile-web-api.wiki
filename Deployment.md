@@ -71,7 +71,7 @@ git push --set-upstream origin release/sprint-#
 
 - Let the team know (and email QA team) that the release branch has been deployed to STAGE, ask developers to review their work there
 
-# Create and deploy a patch to stage
+# Create and deploy a patch to STAGE
 
 ```
 git checkout -b patch/my-fix release/sprint-#
