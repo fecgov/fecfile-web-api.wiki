@@ -30,7 +30,7 @@ You will be prompted for a password.
 ## Management Command (single committee)
 Loads committee data from a JSON file and adds a given user as a member.
 
-Syntax: `python manage.py load_committee_data --filename=<JSON file> --user_identifier=<email or UID>`
+Syntax: `python manage.py load_committee_data --filename <JSON file> --user_identifier <email or UID>`
 
 ## Manually (entire database)
 * Add `COPY <space>_dump_<date>.sql /docker-entrypoint-initdb.d/1.sql` to `db/Dockerfile`
