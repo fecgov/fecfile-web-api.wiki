@@ -5,7 +5,7 @@
 - Web app: https://github.com/fecgov/fecfile-web-app
 - Validator: https://github.com/fecgov/fecfile-validate
 
-_Special Note:_ If the fecfile-validate repo was updated, the commit of the update needs to be updated in the requirements.txt file in the fecfile-web-api repo and the packages.json file in the fecfile-web-app repo, otherwise the CircleCI cache will not roll out the change.
+_Special Note:_ If the fecfile-validate repo was updated, the commit of the update needs to be updated in the `requirements.txt` file in the fecfile-web-api repo and the `packages.json` file in the fecfile-web-app repo, otherwise the CircleCI cache will not roll out the change.
 
 # Automatic deployment of branches
 CircleCI will automatically deploy to environments based on changes to branches.
@@ -85,10 +85,10 @@ git push --set-upstream origin patch/my-fix
 - [auto] `release/sprint-#` is deployed to STAGE.
 - If deploy to STAGE is successful, Developer creates a backfill pr from `release/sprint-#` into `develop`
 - Reviewer approves
-- Developer or Reviewer merges backfill pr
+- Developer or Reviewer merges backfill PR
 - [auto] `develop` is deployed to DEV
 
-# Create and deploy a hotfix
+# Create and deploy a hotfix to PROD
 
 - Using git-flow extensions:
 
