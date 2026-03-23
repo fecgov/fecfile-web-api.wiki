@@ -124,6 +124,8 @@ First deploy to TEST:
 - Merge the `release/sprint-# -> release/test` [fecfile-web-app PR](https://github.com/fecgov/fecfile-web-app/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-web-app?branch=release%2Ftest) for passing tests and successful deploy before continuing
 - Merge the  `release/sprint-# -> release/test` [fecfile-api-proxy PR](https://github.com/fecgov/fecfile-api-proxy/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-api-proxy?branch=release%2Ftest) for passing tests and successful deploy before continuing
 - Merge the `release/sprint-# -> release/test` [fecfile-validate PR](https://github.com/fecgov/fecfile-validate/pulls?q=is%3Apr+is%3Aopen+release) and check [CircleCI](https://app.circleci.com/pipelines/github/fecgov/fecfile-validate?branch=release%2Ftest) for passing tests
+
+Backfill to develop:
 - Test logging in to TEST environment ([test.fecfile.fec.gov](https://test.fecfile.fec.gov/))
 - If commits were made to `release/sprint-#`:
     - Developer creates a PR in GitHub to merge `release/sprint-#` branch into the `develop` branch
