@@ -22,10 +22,10 @@
 ## Report commands
 * delete_committee_reports
     * Delete all reports (and transactions) for a given committee. Optionally also delete contacts associated with the committee.
-    * Syntax: `python manage.py delete_committee_reports committee_id <id> [--delete-contacts]`
+    * Syntax: `python manage.py delete_committee_reports <committee_id> [--delete-contacts]`
 * reset_submitting_report
     * Reset all aspects of an in-progress report submission.
-    * Syntax: `python manage.py reset_submitting_report report_id <id>`
+    * Syntax: `python manage.py reset_submitting_report <report_id>`
 * fail_open_submissions
     * Set the state of all in-progress report submission tasks to FAILED.
     * Syntax: `python manage.py fail_open_submissions`
@@ -33,13 +33,13 @@
 ## Committee Account commands
 * add_user_to_committee
     * Add a user to a committee account.
-    * Syntax: `python manage.py add_user_to_committee --user_email <email> --committee_id <ID>`
+    * Syntax: `python manage.py add_user_to_committee <user_email> <committee_id>`
 * enable_committee_account
     * Enables a committee account.
-    * Syntax: `python manage.py enable_committee_account --committee_id <ID>`
+    * Syntax: `python manage.py enable_committee_account <committee_id>`
 * disable_committee_account
     * Disables a committee account.
-    * Syntax: `python manage.py disable_committee_account --committee_id <ID>`
+    * Syntax: `python manage.py disable_committee_account <committee_id>`
 
 ## User commands
 * reset_security_consent_date
