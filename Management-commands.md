@@ -44,7 +44,7 @@
 ## User commands
 * reset_security_consent_date
     * Resets the security consent expiration date for the user corresponding to the given email.
-    * Syntax: `python manage.py reset_security_consent_date --email <email>`
+    * Syntax: `python manage.py reset_security_consent_date <email>`
 * disable_user
     * Disable (or re-enable) a user with a given UUID or email.
     * Syntax: `python manage.py disable_user [--uuid <UUID> | --email <email>] [--enable <true>]`
