@@ -40,14 +40,14 @@ See [Repositories](#repositories) for full list
 - Make sure all PRs for the given sprint are merged
 - Check to make sure `develop` isn't missing any changes from `main` in all repos
 - Create a release branch:
-- Using git-flow extensions:
+  - Using git-flow extensions:
 ```
 git checkout develop
 git pull 
 git flow release start sprint-#
 git push --set-upstream origin release/sprint-#
 ```
-- Without the git-flow extensions:
+  - Without the git-flow extensions:
 ```
 git checkout develop
 git pull
