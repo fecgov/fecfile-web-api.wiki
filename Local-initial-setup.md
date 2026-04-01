@@ -96,6 +96,10 @@ You'll need to set up git secrets to protect yourself from committing sensitive 
   NOTE: The pre-commit hook is installed GLOBALLY by default so commits to all cloned repositories on your computer will be scanned for sensitive data. See the comments at the top of the script for local install options.
 - See the git-secrets [README](https://github.com/awslabs/git-secrets#readme) for more features.
 
+#### Git Secrets tips:
+- Run `git secrets --scan` to search for pattern matches without committing anything.  This searches based on your current working directory, so run it from the root of a repo or you'll potentially miss matches.
+- Running and/or re-running `./install-git-secrets-hook.sh` will add new patterns to your global git config, but it won't _remove_ any.  To remove any unwanted patterns, you'll need to edit your global git config manually.
+
 ### Code formatting
 
 #### API
