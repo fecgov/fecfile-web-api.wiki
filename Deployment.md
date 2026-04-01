@@ -41,19 +41,19 @@ See [Repositories](#repositories) for full list
 - Check to make sure `develop` isn't missing any changes from `main` in all repos
 - Create a release branch:
   - Using git-flow extensions:
-```
-git checkout develop
-git pull 
-git flow release start sprint-#
-git push --set-upstream origin release/sprint-#
-```
+  ```
+  git checkout develop
+  git pull 
+  git flow release start sprint-#
+  git push --set-upstream origin release/sprint-#
+  ```
   - Without the git-flow extensions:
-```
-git checkout develop
-git pull
-git checkout -b release/sprint-# develop
-git push --set-upstream origin release/sprint-#
-```
+  ```
+  git checkout develop
+  git pull
+  git checkout -b release/sprint-# develop
+  git push --set-upstream origin release/sprint-#
+  ```
 - Developer creates **two** PRs per repository in GitHub to merge `release/sprint-#` branch into `main` and `release/sprint-#` into `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to TEST/PROD.
 - Tag reviewers on pull request(s)
 - [auto] Pushing the release branch triggers deploying to STAGE. 
