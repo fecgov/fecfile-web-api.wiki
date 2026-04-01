@@ -34,11 +34,12 @@ git checkout -b feature/feature_branch develop
 - Reviewer reviews and merges feature branch into `develop` via GitHub
 - [auto] `develop` is deployed to DEV
 
-# Create a release branch
+# Cut the release 
 
 See [Repositories](#repositories) for full list 
 - Make sure all PRs for the given sprint are merged
-
+- Check to make sure `develop` isn't missing any changes from `main` in all repos
+- Create a release branch:
 - Using git-flow extensions:
 ```
 git checkout develop
@@ -46,7 +47,6 @@ git pull
 git flow release start sprint-#
 git push --set-upstream origin release/sprint-#
 ```
-
 - Without the git-flow extensions:
 ```
 git checkout develop
@@ -54,21 +54,15 @@ git pull
 git checkout -b release/sprint-# develop
 git push --set-upstream origin release/sprint-#
 ```
-
 - Developer creates **two** PRs per repository in GitHub to merge `release/sprint-#` branch into `main` and `release/sprint-#` into `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to TEST/PROD.
-- (optional) Tag reviewers on pull request(s)
-- Pushing the release branch triggers deploying to STAGE. Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
+- Tag reviewers on pull request(s)
+- [auto] Pushing the release branch triggers deploying to STAGE. 
+- Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
 - Test logging in to STAGE environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
-- Update the CircleCI `nightly-latest-sprint` schedule trigger target branch to this new one `release/sprint-#` (quick guide coming soon)
+- Update the CircleCI `nightly-latest-sprint` schedule trigger target branch to this new one `release/sprint-#` 
   - navigate to [CircleCI Project Setup](https://app.circleci.com/settings/project/github/fecgov/fecfile-web-app/setup) page, expand accordion, and click the edit button
-    - <img width="900" alt="nightly_nav_and_setup_page" src="https://github.com/user-attachments/assets/48fa3382-a99d-47d9-a9e4-fbb8db5e5586" />
-
-  - update the target branch to the new `release/sprint-#` (image shows previous target branch)
-    - <img height="724" alt="nightly_update_branch" src="https://github.com/user-attachments/assets/251e4719-2117-4f0a-abcd-58b7c6dd149a" />
-
+  - update the target branch to the *new* `release/sprint-#` 
   - scroll down and click save
-    - <img height="724" alt="nightly_scroll_and_save" src="https://github.com/user-attachments/assets/5d7a302e-6b8d-49b2-a1a8-c039cdc7069c" />
-
 - Let the team know (and email QA team) that the release branch has been deployed to STAGE, ask developers to review their work there
 
 # Create and deploy a patch to STAGE
