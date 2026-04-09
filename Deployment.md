@@ -38,7 +38,7 @@ git checkout -b feature/feature_branch develop
 
 See [Repositories](#repositories) for full list 
 - Make sure all PRs for the given sprint are merged
-- Check to make sure `develop` isn't missing any changes from `main` in all repos
+- Check to make sure `develop` isn't missing any changes from `main` in all repos (example: https://github.com/fecgov/fecfile-web-api/compare/develop...main)
 - Create a release branch:
   - Using git-flow extensions:
   ```
