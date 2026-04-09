@@ -63,7 +63,7 @@ See [Repositories](#repositories) for full list
   - navigate to [CircleCI Project Setup](https://app.circleci.com/settings/project/github/fecgov/fecfile-web-app/setup) page, expand accordion, and click the edit button
   - update the target branch to the *new* `release/sprint-#` 
   - scroll down and click save
-- Let the team know (and email QA team) that the release branch has been deployed to STAGE, ask developers to review their work there
+- Let the team know (and tag QA team) that the release branch has been deployed to STAGE, ask developers to review their work there
 
 # Create and deploy a patch to STAGE
 
