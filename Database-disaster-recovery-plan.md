@@ -1,6 +1,8 @@
 - Initiate incident response process
 - Stop the API with `cf stop fecfile-web-api`
 - Contact one of the tech leads to re-enable ssh in the production environment: `cf allow-space-ssh prod`
+- Take a manual backup of the database
 - Follow cloud.gov's backup recovery process: https://cloud.gov/docs/services/relational-database/#backup-and-recovery
+- Inspect new database before deleting manual backup
 - Hold a postmortem
 - Make sure to turn off ssh in the production environment: `cf disallow-space-ssh prod`
