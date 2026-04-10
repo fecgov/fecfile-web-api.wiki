@@ -82,7 +82,7 @@ git push --set-upstream origin patch/my-fix
 - Developer or Reviewer merges backfill PR
 - [auto] `develop` is deployed to DEV
 
-# Create and deploy a hotfix to PROD
+# Create and deploy a hotfix to PROD and TEST
 
 - Using git-flow extensions:
 
@@ -100,12 +100,12 @@ git checkout -b hotfix/my-fix main
 git push --set-upstream origin hotfix/my-fix
 ```
 
-- Developer creates a hotfix branch, commits changes, and **makes a PR to the `main` and `develop` branches**:
+- Developer creates a hotfix branch, commits changes, and **makes a PR to the `main`, `test` and `develop` branches**:
 - Reviewer merges hotfix/my-fix branch into `develop`
 - [auto] `develop` is deployed to DEV. Make sure the build passes before deploying to `main`.
 - Trigger rebuild of `main` without hotfix to ensure stable build.
-- If deploy to DEV is successful, reviewer merges hotfix/my-fix branch into `main`.
-- Make sure E2E tests pass in `main`
+- If deploy to DEV is successful, reviewer merges hotfix/my-fix branch into `main` and `test`
+- Make sure E2E tests pass in `main` and `test`
 
 # Deploying a release to TEST and PROD
 
