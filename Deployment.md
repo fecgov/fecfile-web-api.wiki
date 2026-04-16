@@ -68,11 +68,14 @@ See [Repositories](#repositories) for full list
 # Create and deploy a patch to STAGE
 
 ```
+git checkout release/sprint-#
+git pull
 git checkout -b patch/my-fix release/sprint-#
 # Work happens here
 git push --set-upstream origin patch/my-fix
 ```
 
+- Developer checks out / pulls most recent version of release branch
 - Developer creates a patch branch, commits changes, and **makes a PR to the `release/sprint-#` branch**:
 - Reviewer approves
 - Developer or Reviewer merges patch/my-fix branch into `release/sprint-#`
