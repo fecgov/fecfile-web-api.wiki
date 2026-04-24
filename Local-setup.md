@@ -24,33 +24,57 @@ If you're not a developer, this is all you need! However, if you want to run thi
 
 Let this serve as a comprehensive checklist. This guide will explain how to set up everything listed here, so don't worry about having to do it all at once right away.
 
-## Running the Frontend locally
+## Running the frontend locally
 
-### NPM
+There are two ways to run the frontend locally: directly from node or using nginx.  All cloud.gov environments are using nginx so that offers the most fidelity but using node may be more responsive and offers different console output.
 
-First, install npm. In the terminal, navigate to where you have the `fecfile-web-app/front-end` located on your machine and install packages with:
-
+Either way, you need to have `npm` installed. In a terminal, navigate to the `fecfile-web-app/front-end` directory and install packages with:
 ```
 npm install
 ```
 
-To start a local server that hosts the front end of the application, execute:
+### Direct node
 
+To start a local server that hosts the front end of the application, execute:
 ```
 npx -p @angular/cli ng serve
 ```
 
 If you're a developer and encounter an issue where your frontend code isn't compiling after you save your changes, run this to start the frontend instead:
-
 ```
 npx -p @angular/cli ng serve --poll 2000
 ```
 
-The frontend can then be accessed through your browser at port [4200](http://localhost:4200/).
+### nginx docker
 
-However, before you can access the application, you will also need to start the backend.
+Alternatively, run the frontend in an nginx docker container by running the following bash script from the `fecfile-web-app/front-end` directory:
+```
+./scripts/run-nginx-local.sh
+```
+
+There are many optional arguments that you can pass to this script.  For a list of them, run:
+```
+./scripts/run-nginx-local.sh --help
+```
+
+The most useful of these is _watch mode_.  When run in watch mode, the system detects when you make edits to files locally, rebuilds the app, and sends a refresh signal to the browser.  To run in watch mode, run:
+```
+./scripts/run-nginx-local.sh --watch
+```
+
+#### Dependencies
+
+At the very minimum, you will need Docker installed.  See [below](#docker) for instructions on installing it.
+
+If you want to run in _watch mode_ you will additionally need the `inotify-tools` and `BrowserSync` packages. The script will alert you to any missing dependencies.
+
+<br />
+
+Either way, the frontend is accessed through your browser at port [4200](http://localhost:4200/).
 
 ## Running the Backend locally
+
+Before you can access the application, you will also need to start the backend.
 
 ### Docker
 
