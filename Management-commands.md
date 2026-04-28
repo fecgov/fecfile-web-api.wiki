@@ -48,3 +48,10 @@
 * disable_user
     * Disable (or re-enable) a user with a given UUID or email.
     * Syntax: `python manage.py disable_user [--uuid <UUID> | --email <email>] [--enable <true>]`
+    * Cloud foundry task: 
+      ```
+      cf target -s <space>
+      cf run-task fecfile-web-api --command "python django-backend/manage.py disable_user --email ***@**.com" --name "disable-user"
+      cf logs fecfile-web-api | grep disable-user
+      ```
+
