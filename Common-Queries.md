@@ -137,3 +137,8 @@ for model in [ScheduleC, ScheduleC2, ScheduleD]: print(f"{model.__name__}: {mode
 
 All of the above queries can be run as a management command with:
 `python django-backend/manage.py get_overview [--committee_id <id>]`
+In cloud.gov:
+```
+cf run-task fecfile-web-api --command "python django-backend/manage.py get_overview" --name "get-overview"
+cf logs fecfile-web-api | grep get-overview
+```
