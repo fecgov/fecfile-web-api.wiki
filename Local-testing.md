@@ -16,6 +16,8 @@ You can then run unit tests with:
 python3 manage.py test [-k <test name>]
 ```
 
+To run the `fecfile-validate` tests, from the fecfile-validate directory run `python3 -m pytest`.  You may need to run `pip install pytest` first.
+
 <br />
 
 # Locust testing
