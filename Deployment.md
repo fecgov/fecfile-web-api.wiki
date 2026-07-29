@@ -105,7 +105,7 @@ git checkout -b hotfix/my-fix main
 git push --set-upstream origin hotfix/my-fix
 ```
 
-- Developer creates a hotfix branch, commits changes, and **makes a PR to the `main`, `release/test` and `develop` branches**:
+- Developer creates a hotfix branch *off main*, commits changes, and **makes a PR to the `main`, `release/test` and `develop` branches**:
 - Reviewer merges hotfix/my-fix branch into `develop`
 - [auto] `develop` is deployed to DEV. Make sure the build passes before deploying to `main`.
 - Trigger rebuild of `main` without hotfix to ensure stable build.
