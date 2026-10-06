@@ -21,7 +21,7 @@ If `redis` is passed in then the output will be written to redis. If `S3_SESSION
 You will be prompted for a password.
 3. Prepare .sql file
     *  Because the connect plugin sets the owner to the user that did the pull, we'll run into problems when running the .sql because that user wont exist.
-    * Replace all instances of that username with `postgres`, i.e. `sed -i 's/<"Username">/postgres/g' <dump file>.sql`
+    * Replace all instances of that username with `postgres`, i.e. `sed -i 's/<username_from_tunnel>/postgres/g' <dump file>.sql`
         * NOTE: look into `--no-owner` flag for pg_dump to avoid this issue
     * Move your dump file into `fecfile-web-api/db/`
 
