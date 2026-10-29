@@ -40,6 +40,7 @@ See [Repositories](#repositories) for full list
 - Make sure all PRs for the given sprint are merged
 - Check to make sure `develop` isn't missing any changes from `main` in all repos (example: https://github.com/fecgov/fecfile-web-api/compare/develop...main)
 - For any of the repositories that have changes in the current sprint, follow the next steps (No need to make a release branch if there are not changes in a repository for this sprint)
+- Start with proxy, then validate, then api, then app
 - Create a release branch:
   - Using git-flow extensions:
   ```
