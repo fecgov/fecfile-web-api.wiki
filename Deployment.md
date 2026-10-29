@@ -42,6 +42,8 @@ See [Repositories](#repositories) for full list
 - For any of the repositories that have changes in the current sprint, follow the next steps (No need to make a release branch if there are not changes in a repository for this sprint)
 - Start with proxy, then validate, then api, then app
 - Create a release branch:
+  - NOTE:  Pushing to the repo will initiate the deploy to stage environment.  You can monitor the tests and deploy process from [circleci](https://app.circleci.com/pipelines/github/fecgov).
+
   - Using git-flow extensions:
   ```
   git checkout develop
@@ -56,7 +58,7 @@ See [Repositories](#repositories) for full list
   git checkout -b release/sprint-# develop
   git push --set-upstream origin release/sprint-#
   ```
-- Developer creates **two** PRs per repository in GitHub to merge `release/sprint-#` branch into `main` and `release/sprint-#` into `release/test` branches to track if commits pass deployment checks. The actual merge will happen when deploying a release to TEST/PROD.
+- Developer creates **two** PRs per repository in GitHub to merge `release/sprint-#` branch into `main` and `release/sprint-#` into `release/test` branches. The actual merge will happen when deploying a release to TEST/PROD.
 - Tag reviewers on pull request(s)
 - [auto] Pushing the release branch triggers deploying to STAGE. 
 - Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
