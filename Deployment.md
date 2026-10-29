@@ -59,8 +59,7 @@ See [Repositories](#repositories) for full list
   git push --set-upstream origin release/sprint-#
   ```
 - Developer creates **two** PRs per repository in GitHub to merge `release/sprint-#` branch into `main` and `release/sprint-#` into `release/test` branches. The actual merge will happen when deploying a release to TEST/PROD.
-- Tag reviewers on pull request(s)
-- [auto] Pushing the release branch triggers deploying to STAGE. 
+- Tag reviewers on pull request(s) 
 - Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
 - Test logging in to STAGE environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
 - Update the CircleCI `nightly-latest-sprint` schedule trigger target branch to this new one `release/sprint-#` 
