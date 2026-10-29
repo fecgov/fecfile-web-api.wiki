@@ -61,6 +61,7 @@ See [Repositories](#repositories) for full list
 - Developer creates **two** PRs per repository in GitHub to merge `release/sprint-#` branch into `main` and `release/sprint-#` into `release/test` branches. The actual merge will happen when deploying a release to TEST/PROD.
 - Tag reviewers on pull request(s) 
 - Make sure deploys and end-to-end-tests pass (may need to re-run E2E).
+  - Check things like migrations working correctly on api deploy
 - Test logging in to STAGE environment ([stage.fecfile.fec.gov](https://stage.fecfile.fec.gov/))
 - Update the CircleCI `nightly-latest-sprint` schedule trigger target branch to this new one `release/sprint-#` 
   - navigate to [CircleCI Project Setup](https://app.circleci.com/settings/project/github/fecgov/fecfile-web-app/setup) page, expand accordion, and click the edit button
