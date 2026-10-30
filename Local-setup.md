@@ -106,7 +106,9 @@ export MOCK_EFO_FILING=False
 export EFO_FILING_API_KEY="EFO_get_this_from_team_member"
 ```
 
-*Note* - the default PRODUCTION_OPEN_FEC_API_KEY and STAGE_OPEN_FEC_API_KEY key has a very low rate limit -
+### OpenFEC
+
+The default PRODUCTION_OPEN_FEC_API_KEY and STAGE_OPEN_FEC_API_KEY key has a very low rate limit -
 for a better key, reach out to a team member or get one at https://api.open.fec.gov/developers/
 
 ## Additional Instructions for Contributors
