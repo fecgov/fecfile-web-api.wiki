@@ -85,6 +85,7 @@ git push --set-upstream origin patch/my-fix
 - Developer or Reviewer merges patch/my-fix branch into `release/sprint-#`
 - [auto] `release/sprint-#` is deployed to STAGE.
 - If deploy to STAGE is successful, Developer creates a backfill pr to merge `release/sprint-#` into `develop`
+  - Note: Please avoid merging the patch branch directly into develop to backfill.  This has a nasty side effect of showing false positive diffs between `release/sprint-#` and `develop`, making the prod deployer's job harder.
 - Reviewer approves
 - Developer or Reviewer merges backfill PR
 - [auto] `develop` is deployed to DEV
