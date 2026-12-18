@@ -25,10 +25,10 @@ To run the `fecfile-validate` tests, from the fecfile-validate directory run `py
 
 - Retrieve the  `EFO_FILING_API_KEY` value from the `stage` environment (use cloud.gov dashboard or `cf env fecfile-web-api`) and save it to the `EFO_FILING_API_KEY` env var locally
 
-- Find a committee ID you have the electronic filing password for. You can set this up yourself https://www.fec.gov/help-candidates-and-committees/filing-reports/electronic-filing/create-fecfile-plus-test-committee/ or ask a team member in slack to borrow one of theirs
+- Find a committee ID you have the electronic filing password for ("your filing committee ID"). You can set this up yourself https://www.fec.gov/help-candidates-and-committees/filing-reports/electronic-filing/create-fecfile-plus-test-committee/ or ask a team member in slack to borrow one of theirs
 
-- In `committee_data.json`, change filing ID in `"committee_id": "C99999999",` to a committee  ID you have the efiling password for.
-- In `user_data.json`, change `"model": "committee_accounts.CommitteeAccount"` `committee_id": "C99999999",` to a committee  ID you have the efiling password for.
+- In `committee_data.json`, change filing ID in `"committee_id": "C99999999",` your filing committee ID.
+- In `user_data.json`, change `"model": "committee_accounts.CommitteeAccount"` `committee_id": "C99999999",` to your filing committee ID
 
 - Delete and rebuild docker images with `MOCK_EFO_FILING=False EFO_FILING_API_KEY=$EFO_FILING_API_KEY docker compose up -d` (you may need to delete `fecfile-db`)
 
